@@ -41,7 +41,51 @@
         "text-divider",
         "text-stroke",
         "timeline"
-      ]
+      ],
+      "labels": {
+        "expanding-cta": "Expanding CTA",
+        "tablepress-styler": "TablePress Styler",
+        "svg-animator": "SVG Animator",
+        "paypal-payment-button": "PayPal Payment Button"
+      },
+      "demo_urls": {
+        "expanding-cta": "https://demo.diviessential.com/expanding-cta/",
+        "table-of-contents": "https://demo.diviessential.com/table-of-contents/",
+        "breadcrumb": "https://demo.diviessential.com/breadcrumb/",
+        "tablepress-styler": "https://demo.diviessential.com/table-press-styler/",
+        "post-grid": "https://demo.diviessential.com/post-grid/",
+        "calendar-events": "https://demo.diviessential.com/divi-event-calendar/",
+        "ajax-search": "https://demo.diviessential.com/ajax-search/",
+        "comparison-list": "https://demo.diviessential.com/comparison-list/",
+        "inline-content": "https://demo.diviessential.com/inline-content/",
+        "advance-counter": "https://demo.diviessential.com/advanced-counter/",
+        "svg-animator": "https://demo.diviessential.com/svg-animator/",
+        "paypal-payment-button": "https://demo.diviessential.com/paypal-payment-button/",
+        "advanced-chart": "https://demo.diviessential.com/advanced-chart-module/",
+        "stripe-payment-button": "https://demo.diviessential.com/stripe-button/",
+        "gravity-forms-styler": "https://demo.diviessential.com/gravity-form/",
+        "contact-form-7-styler": "https://demo.diviessential.com/divi-contact-form-7/",
+        "data-table": "https://demo.diviessential.com/data-table/",
+        "advanced-tab": "https://demo.diviessential.com/advanced-tab-pack-1/",
+        "business-hour": "https://diviessential.com/divi-business-hour/",
+        "content-toggle": "https://demo.diviessential.com/content-toggle-pack-1/",
+        "dual-button": "https://diviessential.com/divi-dual-button/",
+        "feature-list": "https://diviessential.com/divi-feature-list/",
+        "gradient-text": "https://diviessential.com/divi-gradient-text/",
+        "text-mask": "https://diviessential.com/divi-text-mask/",
+        "divi-lottie": "https://diviessential.com/divi-lottie/#lottie-design",
+        "minimal-image": "https://diviessential.com/divi-minimal-image-hover-effect/",
+        "multi-heading": "https://diviessential.com/divi-multi-heading/",
+        "single-button": "https://diviessential.com/divi-next-button/",
+        "price-list": "https://diviessential.com/divi-price-list/",
+        "next-divider": "https://diviessential.com/divi-next-divider/#divi-next-divider-demo",
+        "promo-box": "https://diviessential.com/next-promo-box/",
+        "divi-rating": "https://diviessential.com/divi-rating/",
+        "divi-review": "https://diviessential.com/divi-review/",
+        "text-divider": "https://diviessential.com/divi-text-divider/#divi-text-divider-demo",
+        "text-stroke": "https://diviessential.com/divi-text-stroke/",
+        "timeline": "https://diviessential.com/divi-timeline/"
+      }
     },
     {
       "slug": "animated",
@@ -86,7 +130,52 @@
         "text-stroke-motion",
         "text-tilt-effect",
         "ultimate-image-hover"
-      ]
+      ],
+      "labels": {
+        "3d-globe-map": "3D Globe Map",
+        "3d-flip-box": "3D Flip Box"
+      },
+      "demo_urls": {
+        "spinning-wheel": "https://demo.diviessential.com/spinning-wheel/",
+        "video-gallery": "https://demo.diviessential.com/video-gallery/",
+        "skill-bars": "https://demo.diviessential.com/skill-bar/",
+        "text-marquee": "https://demo.diviessential.com/text-marquee/",
+        "rotating-text": "https://demo.diviessential.com/rotating-text/",
+        "advanced-video": "https://demo.diviessential.com/advanced-video-player/",
+        "solar-orbit": "https://demo.diviessential.com/divi-solar-orbit/",
+        "scrolling-zoom-gallery": "https://demo.diviessential.com/scrolling-zoom-gallery/",
+        "news-ticker": "https://demo.diviessential.com/news-ticker/",
+        "3d-globe-map": "https://demo.diviessential.com/3d-globe-map/",
+        "throwable-items": "https://demo.diviessential.com/throwable-items/",
+        "scrolling-text": "https://demo.diviessential.com/text-scroll/",
+        "audio-player": "https://demo.diviessential.com/advanced-audio-player/",
+        "stacked-images": "https://demo.diviessential.com/stacked-images/",
+        "interactive-circle": "https://demo.diviessential.com/interactive-cirlce/",
+        "countdown-timer": "https://demo.diviessential.com/time-countdown/",
+        "before-after": "https://diviessential.com/divi-before-after-module/",
+        "circular-image": "https://diviessential.com/divi-circular-image-effect/#circular-effect-1",
+        "flip-box": "https://diviessential.com/divi-flip-box/#layoutone",
+        "3d-flip-box": "https://diviessential.com/3d-flip-box/#layoutnew",
+        "floating-element": "https://diviessential.com/divi-floating-elements/",
+        "glitch-text": "https://diviessential.com/divi-glitch-text/",
+        "divi-hotspot": "https://diviessential.com/divi-hotspot/#demolayouts",
+        "image-accordion": "https://diviessential.com/divi-image-accordion/",
+        "image-hover-box": "https://diviessential.com/divi-image-hover-box-effect/",
+        "image-icon-effect": "https://diviessential.com/divi-image-icon-effect/",
+        "image-reveal": "https://diviessential.com/divi-image-reveal/",
+        "image-scroll-effect": "https://diviessential.com/divi-image-scroll-effect/",
+        "masonry-gallery": "https://diviessential.com/masonry-demos/",
+        "image-magnifier": "https://diviessential.com/image-magnifier-demos/",
+        "advanced-blurb": "https://diviessential.com/divi-next-blurb/#download",
+        "step-flow": "https://diviessential.com/step-flow/",
+        "text-animation": "https://demo.diviessential.com/text-animation-effects/",
+        "text-color-motion": "https://diviessential.com/divi-text-color-motion/",
+        "text-highlight": "https://diviessential.com/divi-text-highlight/",
+        "text-hover-highlight": "https://diviessential.com/divi-text-hover-highlight/",
+        "text-stroke-motion": "https://diviessential.com/divi-text-stroke-motion/",
+        "text-tilt-effect": "https://diviessential.com/divi-text-tilt/",
+        "ultimate-image-hover": "https://diviessential.com/divi-ultimate-image-effect/"
+      }
     },
     {
       "slug": "carousel",
@@ -101,7 +190,21 @@
         "logo-carousel",
         "testimonial-carousel",
         "product-carousel"
-      ]
+      ],
+      "labels": {
+        "3d-cube-slider": "3D Cube Slider"
+      },
+      "demo_urls": {
+        "scroll-stacked-cards": "https://demo.diviessential.com/scroll-stacking-cards/",
+        "logo-tree": "https://demo.diviessential.com/logo-tree/",
+        "3d-cube-slider": "https://diviessential.com/divi-3d-cube-slider/",
+        "divi-carousel": "https://diviessential.com/divi-carousel/#divi-carousel-demo",
+        "post-carousel": "https://diviessential.com/divi-post-carousel/#post-carousel-demo",
+        "gallery-slider": "https://diviessential.com/divi-gallery-slider/#gallery-slider-demo",
+        "logo-carousel": "https://diviessential.com/divi-logo-carousel/",
+        "testimonial-carousel": "https://diviessential.com/divi-testimonial-carousel/#demo_one",
+        "product-carousel": "https://demo.diviessential.com/divi-product-carousel/"
+      }
     },
     {
       "slug": "team",
@@ -112,7 +215,14 @@
         "next-person",
         "team-social-reveal",
         "team-overlay-card"
-      ]
+      ],
+      "demo_urls": {
+        "team-member-overlay": "https://diviessential.com/divi-team-member-overlay/",
+        "creative-team": "https://diviessential.com/divi-creative-team/",
+        "next-person": "https://diviessential.com/divi-next-person/",
+        "team-social-reveal": "https://diviessential.com/divi-team-social-reveal/",
+        "team-overlay-card": "https://diviessential.com/divi-team-overlay-card/"
+      }
     },
     {
       "slug": "social-media",
@@ -128,7 +238,19 @@
         "facebook-like",
         "facebook-page",
         "facebook-share"
-      ]
+      ],
+      "demo_urls": {
+        "instagram-carousel": "https://demo.diviessential.com/instagram-feed-carousel/",
+        "social-share-buttons": "https://demo.diviessential.com/social-share-button/",
+        "x-timeline": "https://diviessential.com/divi-x-timeline/",
+        "x-post": "https://diviessential.com/divi-x-post/",
+        "x-follow": "https://diviessential.com/divi-x-follow/",
+        "facebook-embedded-post": "https://diviessential.com/divi-facebook-embedded-post/",
+        "facebook-embedded-video": "https://diviessential.com/divi-facebook-embedded-video/",
+        "facebook-like": "https://diviessential.com/divi-facebook-like/",
+        "facebook-page": "https://diviessential.com/divi-facebook-page/",
+        "facebook-share": "https://diviessential.com/divi-facebook-share/"
+      }
     },
     {
       "slug": "starter-templates",
@@ -237,6 +359,343 @@
         "Contact Us": "Contact",
         "Property Details": "Property Details",
         "Property Listing": "Property Listing"
+      },
+      "labels": {
+        "ai": "AI",
+        "consult": "Consulting",
+        "realio": "Real Estate"
+      },
+      "demo_urls": {
+        "agency": "https://theme-agency.diviessential.com/",
+        "ai": "https://theme-ai.diviessential.com/",
+        "consult": "https://theme-consult.diviessential.com/",
+        "fitness": "https://theme-fitness.diviessential.com/",
+        "garage": "https://theme-garage.diviessential.com/",
+        "garden": "https://theme-garden.diviessential.com/",
+        "handyman": "https://theme-handyman.diviessential.com/",
+        "hosting": "https://theme-hosting.diviessential.com/",
+        "law": "https://theme-law.diviessential.com/",
+        "marketing-agency": "https://marketing-agency.diviessential.com/",
+        "medical": "https://theme-medical.diviessential.com/",
+        "realio": "https://theme-realio.diviessential.com/",
+        "roofing": "https://roofing.diviessential.com/",
+        "solar": "https://theme-solar.diviessential.com/",
+        "agency/demo-1": "https://theme-agency.diviessential.com/",
+        "agency/demo-2": "https://theme-agency.diviessential.com/about/",
+        "agency/demo-3": "https://theme-agency.diviessential.com/projects/",
+        "agency/demo-4": "https://theme-agency.diviessential.com/contact/",
+        "ai/demo-1": "https://theme-ai.diviessential.com/",
+        "ai/demo-2": "https://theme-ai.diviessential.com/about/",
+        "ai/demo-3": "https://theme-ai.diviessential.com/services/",
+        "ai/demo-4": "https://theme-ai.diviessential.com/services-details/",
+        "ai/demo-5": "https://theme-ai.diviessential.com/projects/",
+        "ai/demo-6": "https://theme-ai.diviessential.com/project-details/",
+        "ai/demo-7": "https://theme-ai.diviessential.com/gallery/",
+        "ai/demo-8": "https://theme-ai.diviessential.com/contact/",
+        "consult/demo-1": "https://theme-consult.diviessential.com/",
+        "consult/demo-2": "https://theme-consult.diviessential.com/about/",
+        "consult/demo-3": "https://theme-consult.diviessential.com/services/",
+        "consult/demo-4": "https://theme-consult.diviessential.com/project-2/",
+        "consult/demo-5": "https://theme-consult.diviessential.com/project-details/",
+        "consult/demo-6": "https://theme-consult.diviessential.com/pricing/",
+        "consult/demo-7": "https://theme-consult.diviessential.com/blog/",
+        "consult/demo-8": "https://theme-consult.diviessential.com/blog-details/",
+        "consult/demo-9": "https://theme-consult.diviessential.com/contact/",
+        "fitness/demo-1": "https://theme-fitness.diviessential.com/",
+        "fitness/demo-2": "https://theme-fitness.diviessential.com/about/",
+        "fitness/demo-3": "https://theme-fitness.diviessential.com/services/",
+        "fitness/demo-4": "https://theme-fitness.diviessential.com/service-details/",
+        "fitness/demo-5": "https://theme-fitness.diviessential.com/trainer/",
+        "fitness/demo-6": "https://theme-fitness.diviessential.com/trainer-details/",
+        "fitness/demo-7": "https://theme-fitness.diviessential.com/pricing/",
+        "fitness/demo-8": "https://theme-fitness.diviessential.com/contact/",
+        "garage/demo-1": "https://theme-garage.diviessential.com/",
+        "garage/demo-2": "https://theme-garage.diviessential.com/about/",
+        "garage/demo-3": "https://theme-garage.diviessential.com/services/",
+        "garage/demo-4": "https://theme-garage.diviessential.com/services-details/",
+        "garage/demo-5": "https://theme-garage.diviessential.com/gallery/",
+        "garage/demo-6": "https://theme-garage.diviessential.com/team/",
+        "garage/demo-7": "https://theme-garage.diviessential.com/contact/",
+        "garden/demo-1": "https://theme-garden.diviessential.com/",
+        "garden/demo-2": "https://theme-garden.diviessential.com/about/",
+        "garden/demo-3": "https://theme-garden.diviessential.com/services/",
+        "garden/demo-4": "https://theme-garden.diviessential.com/project-details/",
+        "garden/demo-5": "https://theme-garden.diviessential.com/gallery/",
+        "garden/demo-6": "https://theme-garden.diviessential.com/contact/",
+        "handyman/demo-1": "https://theme-handyman.diviessential.com/",
+        "handyman/demo-3": "https://theme-handyman.diviessential.com/services/",
+        "handyman/demo-5": "https://theme-handyman.diviessential.com/projects/",
+        "handyman/demo-6": "https://theme-handyman.diviessential.com/project-details/",
+        "handyman/demo-7": "https://theme-handyman.diviessential.com/gallery/",
+        "handyman/demo-8": "https://theme-handyman.diviessential.com/contact-us/",
+        "handyman/demo-2": "https://theme-handyman.diviessential.com/about-us/",
+        "handyman/demo-4": "https://theme-handyman.diviessential.com/service-details/",
+        "hosting/demo-1": "https://theme-hosting.diviessential.com/",
+        "hosting/demo-2": "https://theme-hosting.diviessential.com/about/",
+        "hosting/demo-3": "https://theme-hosting.diviessential.com/services/",
+        "hosting/demo-4": "https://theme-hosting.diviessential.com/service-details/",
+        "hosting/demo-5": "https://theme-hosting.diviessential.com/projects/",
+        "hosting/demo-6": "https://theme-hosting.diviessential.com/project-details/",
+        "hosting/demo-7": "https://theme-hosting.diviessential.com/pricing/",
+        "hosting/demo-8": "https://theme-hosting.diviessential.com/blog/",
+        "hosting/demo-9": "https://theme-hosting.diviessential.com/blog-details/",
+        "law/demo-1": "https://theme-law.diviessential.com/",
+        "law/demo-2": "https://theme-law.diviessential.com/about/",
+        "law/demo-3": "https://theme-law.diviessential.com/services/",
+        "law/demo-4": "https://theme-law.diviessential.com/services-details/",
+        "law/demo-5": "https://theme-law.diviessential.com/blog/",
+        "law/demo-6": "https://theme-law.diviessential.com/contact/",
+        "marketing-agency/demo-1": "https://marketing-agency.diviessential.com/",
+        "marketing-agency/demo-2": "https://marketing-agency.diviessential.com/about/",
+        "marketing-agency/demo-3": "https://marketing-agency.diviessential.com/our-services/",
+        "marketing-agency/demo-4": "https://marketing-agency.diviessential.com/our-project/",
+        "marketing-agency/demo-5": "https://marketing-agency.diviessential.com/contact/",
+        "medical/demo-1": "https://theme-medical.diviessential.com/",
+        "medical/demo-2": "https://theme-medical.diviessential.com/about/",
+        "medical/demo-3": "https://theme-medical.diviessential.com/services/",
+        "medical/demo-4": "https://theme-medical.diviessential.com/gallery/",
+        "medical/demo-5": "https://theme-medical.diviessential.com/doctors/",
+        "medical/demo-6": "https://theme-medical.diviessential.com/profile/",
+        "medical/demo-7": "https://theme-medical.diviessential.com/contact/",
+        "realio/demo-1": "https://theme-realio.diviessential.com/",
+        "realio/demo-2": "https://theme-realio.diviessential.com/about/",
+        "realio/demo-4": "https://theme-realio.diviessential.com/property-details/",
+        "realio/demo-6": "https://theme-realio.diviessential.com/agent-details/",
+        "realio/demo-7": "https://theme-realio.diviessential.com/contact/",
+        "realio/demo-5": "https://theme-realio.diviessential.com/agent/",
+        "roofing/demo-1": "https://roofing.diviessential.com/",
+        "roofing/demo-2": "https://roofing.diviessential.com/about-us/",
+        "roofing/demo-3": "https://roofing.diviessential.com/service/",
+        "roofing/demo-4": "https://roofing.diviessential.com/service-details/",
+        "roofing/demo-5": "https://roofing.diviessential.com/our-projects/",
+        "roofing/demo-6": "https://roofing.diviessential.com/project-details/",
+        "roofing/demo-7": "https://roofing.diviessential.com/our-pricing/",
+        "roofing/demo-8": "https://roofing.diviessential.com/our-blogs/",
+        "roofing/demo-9": "https://roofing.diviessential.com/contact/",
+        "solar/demo-1": "https://theme-solar.diviessential.com/",
+        "solar/demo-2": "https://theme-solar.diviessential.com/solar-about/",
+        "solar/demo-4": "https://theme-solar.diviessential.com/solar-project/",
+        "solar/demo-5": "https://theme-solar.diviessential.com/solar-gallery/",
+        "solar/demo-6": "https://theme-solar.diviessential.com/solar-blog/",
+        "solar/demo-7": "https://theme-solar.diviessential.com/solar-contact/"
+      },
+      "details_urls": {
+        "agency": "https://diviessential.com/agency-full-website-single-details-page/",
+        "ai": "https://diviessential.com/ai-full-website-single-details-page/",
+        "consult": "https://diviessential.com/consult-full-website-single-details-page/",
+        "fitness": "https://diviessential.com/fitnessfull-website-single-details-page/",
+        "garage": "https://diviessential.com/garage-full-website-single-details-page/",
+        "garden": "https://diviessential.com/gardener-full-website-single-details-page/",
+        "handyman": "https://diviessential.com/handyman-full-website-single-details-page/",
+        "hosting": "https://diviessential.com/hosting-full-website-single-details-page/",
+        "law": "https://diviessential.com/law-full-website-single-details-page/",
+        "marketing-agency": "https://diviessential.com/marketing-full-website-single-details-page/",
+        "medical": "https://diviessential.com/medical-full-website-single-details-page/",
+        "realio": "https://diviessential.com/realio-full-website-single-details-page/",
+        "roofing": "https://diviessential.com/roofing-divi-prebuilt-website/",
+        "solar": "https://diviessential.com/solar-divi-prebuilt-website/"
+      },
+      "downloads": {
+        "agency": "https://diviessential.com/wp-content/uploads/2022/12/Agency-All-Layouts-Import.json",
+        "ai": "https://diviessential.com/wp-content/uploads/2022/12/Ai-All-Layouts-Import.json",
+        "consult": "https://diviessential.com/wp-content/uploads/2026/11/Consult-Pre-Built-Website.json",
+        "fitness": "https://diviessential.com/wp-content/uploads/2026/11/Fitness-Pre-Built-Website.json",
+        "garage": "https://diviessential.com/wp-content/uploads/2022/12/Garage-All-Layouts-Import.json",
+        "garden": "https://diviessential.com/wp-content/uploads/2023/01/Gardener-All-Layouts-Import.json",
+        "handyman": "https://diviessential.com/wp-content/uploads/2026/11/Hanyman-Pre-Built-Website.json",
+        "hosting": "https://diviessential.com/wp-content/uploads/2026/11/Hoisting-Pre-Built-Website.json",
+        "law": "https://diviessential.com/wp-content/uploads/2022/12/Law-All-Layouts-Import.json",
+        "marketing-agency": "https://diviessential.com/wp-content/uploads/2026/11/Marketing-Agency-Pre-Built-Website.json",
+        "medical": "https://diviessential.com/wp-content/uploads/2022/12/Medical-All-Layouts-Import.json",
+        "realio": "https://diviessential.com/wp-content/uploads/2026/11/Realio-Pre-Built-Website.json",
+        "roofing": "https://diviessential.com/wp-content/uploads/2025/10/Roofing-Pre-Built-Website.json",
+        "solar": "https://diviessential.com/wp-content/uploads/2025/02/Solar-prebuilt-website.json"
+      },
+      "about": {
+        "agency": {
+          "text": "A complete Divi website for web design and creative agencies. It introduces your team and services, shows your projects and gives new clients a clear way to contact you.",
+          "perfect_for": [
+            "Web Design Agencies",
+            "Creative Studios",
+            "Development Teams",
+            "Freelancers"
+          ],
+          "tags": [
+            "Agency",
+            "Creative"
+          ]
+        },
+        "ai": {
+          "text": "A complete Divi website for AI and technology companies. It covers your services, projects and gallery, with detail pages for explaining each solution in depth.",
+          "perfect_for": [
+            "AI Companies",
+            "Tech Startups",
+            "Software Teams",
+            "Robotics Firms"
+          ],
+          "tags": [
+            "Technology",
+            "AI"
+          ]
+        },
+        "consult": {
+          "text": "Consulting is a complete Divi website for consulting firms and advisors. It covers every page a service business needs, from a homepage built to win enquiries to services, case studies, pricing and a blog.",
+          "perfect_for": [
+            "Business Consultants",
+            "Advisory Firms",
+            "Business Coaches",
+            "Financial Advisors",
+            "Agencies"
+          ],
+          "tags": [
+            "Business",
+            "Consulting"
+          ]
+        },
+        "fitness": {
+          "text": "A complete Divi website for gyms and fitness businesses. It presents your classes and services, introduces your trainers and lays out your membership pricing.",
+          "perfect_for": [
+            "Gyms",
+            "Fitness Studios",
+            "Personal Trainers",
+            "Yoga & CrossFit Centres",
+            "Wellness Clubs"
+          ],
+          "tags": [
+            "Fitness",
+            "Health"
+          ]
+        },
+        "garage": {
+          "text": "A complete Divi website for garages and vehicle repair shops. It explains your services, introduces your team and shows your work in a gallery.",
+          "perfect_for": [
+            "Auto Repair Shops",
+            "Garages",
+            "Car Service Centers",
+            "Mechanics"
+          ],
+          "tags": [
+            "Automotive",
+            "Repair"
+          ]
+        },
+        "garden": {
+          "text": "A complete Divi website for gardening and landscaping businesses. It shows your services, finished projects and a gallery of the outdoor spaces you have created.",
+          "perfect_for": [
+            "Gardeners",
+            "Landscapers",
+            "Garden Designers",
+            "Garden Centers"
+          ],
+          "tags": [
+            "Gardening",
+            "Landscaping"
+          ]
+        },
+        "handyman": {
+          "text": "A complete Divi website for handyman and home repair services. It presents your services, completed projects and gallery, and makes it easy to get in touch.",
+          "perfect_for": [
+            "Handymen",
+            "Home Repair Services",
+            "Renovation Contractors",
+            "Maintenance Teams"
+          ],
+          "tags": [
+            "Home Services",
+            "Repair"
+          ]
+        },
+        "hosting": {
+          "text": "A complete Divi website for web hosting companies. It explains your services, compares your hosting plans and includes project and blog pages.",
+          "perfect_for": [
+            "Web Hosting Providers",
+            "Domain Sellers",
+            "Cloud Services",
+            "IT Companies"
+          ],
+          "tags": [
+            "Hosting",
+            "Technology"
+          ]
+        },
+        "law": {
+          "text": "A complete Divi website for law firms and attorneys. It explains your practice areas, introduces your lawyers and includes a blog for legal advice.",
+          "perfect_for": [
+            "Law Firms",
+            "Attorneys",
+            "Legal Advisors",
+            "Notaries"
+          ],
+          "tags": [
+            "Legal",
+            "Law Firm"
+          ]
+        },
+        "marketing-agency": {
+          "text": "A complete Divi website for digital marketing agencies. It presents your services and campaign work in a bold design that leads visitors to contact you.",
+          "perfect_for": [
+            "Digital Marketing Agencies",
+            "SEO Teams",
+            "Social Media Teams",
+            "Branding Studios"
+          ],
+          "tags": [
+            "Marketing",
+            "Agency"
+          ]
+        },
+        "medical": {
+          "text": "A complete Divi website for doctors, clinics and medical practices. It explains your services, introduces your doctors with profile pages and helps patients get in touch.",
+          "perfect_for": [
+            "Doctors",
+            "Clinics",
+            "Medical Practices",
+            "Health Centers"
+          ],
+          "tags": [
+            "Medical",
+            "Healthcare"
+          ]
+        },
+        "realio": {
+          "text": "A complete Divi website for real estate businesses. It showcases property details, introduces your agents and helps turn visitors into buyers.",
+          "perfect_for": [
+            "Real Estate Agencies",
+            "Property Agents",
+            "Brokers",
+            "Property Developers"
+          ],
+          "tags": [
+            "Real Estate",
+            "Property"
+          ]
+        },
+        "roofing": {
+          "text": "A complete Divi website for roofing companies. It covers your services, finished projects, pricing and a blog for maintenance tips.",
+          "perfect_for": [
+            "Roofing Companies",
+            "Roof Repair Services",
+            "Roof Installers",
+            "Contractors"
+          ],
+          "tags": [
+            "Roofing",
+            "Construction"
+          ]
+        },
+        "solar": {
+          "text": "A complete Divi website for solar and renewable energy companies. It introduces your company and shows your projects, gallery and blog.",
+          "perfect_for": [
+            "Solar Installers",
+            "Renewable Energy Companies",
+            "Solar Suppliers",
+            "Energy Consultants"
+          ],
+          "tags": [
+            "Solar",
+            "Energy"
+          ]
+        }
       }
     }
   ],
@@ -6423,28 +6882,57 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/agency/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/agency/demo-1/thumbnail-small.webp",
-        "v": "a41edd0a"
+        "v": "a41edd0a",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-step-flow",
+          "next-team-overlay",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/agency/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/agency/demo-2/thumbnail-small.webp",
-        "v": "2c4c93b1"
+        "v": "2c4c93b1",
+        "modules": [
+          "floating-elements",
+          "logo-carousel-parent",
+          "masonry-gallery",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Projects",
         "thumbnail": "prebuilt-websites/agency/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/agency/demo-3/thumbnail-small.webp",
-        "v": "5ad80ff0"
+        "v": "5ad80ff0",
+        "modules": [
+          "next-blurb",
+          "next-step-flow",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/agency/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/agency/demo-4/thumbnail-small.webp",
-        "v": "e0c3cfbf"
+        "v": "e0c3cfbf",
+        "modules": [
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "prebuilt-websites__ai": [
@@ -6453,56 +6941,105 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/ai/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/ai/demo-1/thumbnail-small.webp",
-        "v": "620308d8"
+        "v": "620308d8",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider",
+          "text-highlight"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/ai/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/ai/demo-2/thumbnail-small.webp",
-        "v": "0400a8a9"
+        "v": "0400a8a9",
+        "modules": [
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Services",
         "thumbnail": "prebuilt-websites/ai/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/ai/demo-3/thumbnail-small.webp",
-        "v": "127086b1"
+        "v": "127086b1",
+        "modules": [
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Services Details",
         "thumbnail": "prebuilt-websites/ai/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/ai/demo-4/thumbnail-small.webp",
-        "v": "49d03b2f"
+        "v": "49d03b2f",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Projects",
         "thumbnail": "prebuilt-websites/ai/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/ai/demo-5/thumbnail-small.webp",
-        "v": "3dfe1b15"
+        "v": "3dfe1b15",
+        "modules": [
+          "button",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Project Details",
         "thumbnail": "prebuilt-websites/ai/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/ai/demo-6/thumbnail-small.webp",
-        "v": "bf2b94f3"
+        "v": "bf2b94f3",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Gallery",
         "thumbnail": "prebuilt-websites/ai/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/ai/demo-7/thumbnail-small.webp",
-        "v": "01558a20"
+        "v": "01558a20",
+        "modules": [
+          "button",
+          "masonry-gallery",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-8",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/ai/demo-8/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/ai/demo-8/thumbnail-small.webp",
-        "v": "28a587c5"
+        "v": "28a587c5",
+        "modules": [
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "prebuilt-websites__consult": [
@@ -6511,63 +7048,114 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/consult/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/consult/demo-1/thumbnail-small.webp",
-        "v": "95937700"
+        "v": "95937700",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "masonry-gallery",
+          "next-blurb",
+          "next-faq",
+          "next-step-flow",
+          "next-team-overlay",
+          "post-grid",
+          "rating",
+          "rotating-text",
+          "text-marquee"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/consult/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/consult/demo-2/thumbnail-small.webp",
-        "v": "8cdbdd34"
+        "v": "8cdbdd34",
+        "modules": [
+          "advanced-icon",
+          "button",
+          "next-step-flow",
+          "next-team-overlay",
+          "rating",
+          "review",
+          "rotating-text"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Services",
         "thumbnail": "prebuilt-websites/consult/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/consult/demo-3/thumbnail-small.webp",
-        "v": "9bb3a3e1"
+        "v": "9bb3a3e1",
+        "modules": [
+          "advanced-icon",
+          "next-blurb"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Project",
         "thumbnail": "prebuilt-websites/consult/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/consult/demo-4/thumbnail-small.webp",
-        "v": "5f605028"
+        "v": "5f605028",
+        "modules": [
+          "advanced-icon",
+          "button"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Project Details",
         "thumbnail": "prebuilt-websites/consult/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/consult/demo-5/thumbnail-small.webp",
-        "v": "d57bce6e"
+        "v": "d57bce6e",
+        "modules": [
+          "advanced-icon",
+          "feature-list"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Pricing",
         "thumbnail": "prebuilt-websites/consult/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/consult/demo-6/thumbnail-small.webp",
-        "v": "bdc1eede"
+        "v": "bdc1eede",
+        "modules": [
+          "advanced-icon",
+          "button",
+          "content-toggle"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Blog",
         "thumbnail": "prebuilt-websites/consult/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/consult/demo-7/thumbnail-small.webp",
-        "v": "25eec93c"
+        "v": "25eec93c",
+        "modules": [
+          "advanced-icon",
+          "post-grid"
+        ]
       },
       {
         "demo": "demo-8",
         "title": "Blog Details",
         "thumbnail": "prebuilt-websites/consult/demo-8/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/consult/demo-8/thumbnail-small.webp",
-        "v": "7916c89a"
+        "v": "7916c89a",
+        "modules": [
+          "advanced-icon",
+          "feature-list"
+        ]
       },
       {
         "demo": "demo-9",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/consult/demo-9/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/consult/demo-9/thumbnail-small.webp",
-        "v": "c9e8de6d"
+        "v": "c9e8de6d",
+        "modules": [
+          "advanced-icon"
+        ]
       }
     ],
     "prebuilt-websites__fitness": [
@@ -6576,56 +7164,109 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/fitness/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/fitness/demo-1/thumbnail-small.webp",
-        "v": "e5043d73"
+        "v": "e5043d73",
+        "modules": [
+          "advanced-icon",
+          "button",
+          "content-toggle",
+          "image-accordion",
+          "next-gradient-text",
+          "next-team-overlay",
+          "next-video",
+          "testimonial-slider",
+          "text-marquee"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/fitness/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/fitness/demo-2/thumbnail-small.webp",
-        "v": "48af1747"
+        "v": "48af1747",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "data-table",
+          "next-gradient-text",
+          "next-team-overlay",
+          "next-video",
+          "text-marquee"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Services",
         "thumbnail": "prebuilt-websites/fitness/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/fitness/demo-3/thumbnail-small.webp",
-        "v": "e69dd3a7"
+        "v": "e69dd3a7",
+        "modules": [
+          "advanced-icon",
+          "text-marquee"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Service Details",
         "thumbnail": "prebuilt-websites/fitness/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/fitness/demo-4/thumbnail-small.webp",
-        "v": "0313bfe3"
+        "v": "0313bfe3",
+        "modules": [
+          "advanced-icon",
+          "text-marquee"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Trainer",
         "thumbnail": "prebuilt-websites/fitness/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/fitness/demo-5/thumbnail-small.webp",
-        "v": "2dedcc18"
+        "v": "2dedcc18",
+        "modules": [
+          "advanced-icon",
+          "button",
+          "next-team-overlay",
+          "text-marquee"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Trainer Details",
         "thumbnail": "prebuilt-websites/fitness/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/fitness/demo-6/thumbnail-small.webp",
-        "v": "79e8ffb9"
+        "v": "79e8ffb9",
+        "modules": [
+          "advanced-icon",
+          "next-skill-bars",
+          "text-marquee"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Pricing",
         "thumbnail": "prebuilt-websites/fitness/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/fitness/demo-7/thumbnail-small.webp",
-        "v": "cea43c7a"
+        "v": "cea43c7a",
+        "modules": [
+          "advanced-icon",
+          "button",
+          "content-toggle",
+          "next-faq",
+          "text-marquee"
+        ]
       },
       {
         "demo": "demo-8",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/fitness/demo-8/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/fitness/demo-8/thumbnail-small.webp",
-        "v": "0a417b84"
+        "v": "0a417b84",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "next-faq",
+          "text-marquee"
+        ]
       }
     ],
     "prebuilt-websites__garage": [
@@ -6634,49 +7275,97 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/garage/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garage/demo-1/thumbnail-small.webp",
-        "v": "bb614b97"
+        "v": "bb614b97",
+        "modules": [
+          "before-after",
+          "button",
+          "feature-list",
+          "floating-elements",
+          "gallery-slider",
+          "image-accordion",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-step-flow",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/garage/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garage/demo-2/thumbnail-small.webp",
-        "v": "0eed62ae"
+        "v": "0eed62ae",
+        "modules": [
+          "before-after",
+          "button",
+          "feature-list",
+          "floating-elements",
+          "image-accordion",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Services",
         "thumbnail": "prebuilt-websites/garage/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garage/demo-3/thumbnail-small.webp",
-        "v": "8c39b046"
+        "v": "8c39b046",
+        "modules": [
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Services Details",
         "thumbnail": "prebuilt-websites/garage/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garage/demo-4/thumbnail-small.webp",
-        "v": "757caed2"
+        "v": "757caed2",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Gallery",
         "thumbnail": "prebuilt-websites/garage/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garage/demo-5/thumbnail-small.webp",
-        "v": "4f889344"
+        "v": "4f889344",
+        "modules": [
+          "masonry-gallery",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Team",
         "thumbnail": "prebuilt-websites/garage/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garage/demo-6/thumbnail-small.webp",
-        "v": "cc65a055"
+        "v": "cc65a055",
+        "modules": [
+          "floating-elements",
+          "image-accordion",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/garage/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garage/demo-7/thumbnail-small.webp",
-        "v": "30cc6b54"
+        "v": "30cc6b54",
+        "modules": [
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "prebuilt-websites__garden": [
@@ -6685,42 +7374,86 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/garden/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garden/demo-1/thumbnail-small.webp",
-        "v": "0b1239b0"
+        "v": "0b1239b0",
+        "modules": [
+          "before-after",
+          "button",
+          "dual-button",
+          "feature-list",
+          "floating-elements",
+          "image-accordion",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/garden/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garden/demo-2/thumbnail-small.webp",
-        "v": "3735c7fa"
+        "v": "3735c7fa",
+        "modules": [
+          "before-after",
+          "button",
+          "feature-list",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Services",
         "thumbnail": "prebuilt-websites/garden/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garden/demo-3/thumbnail-small.webp",
-        "v": "1fcab69d"
+        "v": "1fcab69d",
+        "modules": [
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Project Details",
         "thumbnail": "prebuilt-websites/garden/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garden/demo-4/thumbnail-small.webp",
-        "v": "36eec469"
+        "v": "36eec469",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Gallery",
         "thumbnail": "prebuilt-websites/garden/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garden/demo-5/thumbnail-small.webp",
-        "v": "2ee65a0f"
+        "v": "2ee65a0f",
+        "modules": [
+          "floating-elements",
+          "masonry-gallery",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/garden/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/garden/demo-6/thumbnail-small.webp",
-        "v": "465c4ff5"
+        "v": "465c4ff5",
+        "modules": [
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "prebuilt-websites__handyman": [
@@ -6729,56 +7462,86 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/handyman/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/handyman/demo-1/thumbnail-small.webp",
-        "v": "5189df32"
+        "v": "5189df32",
+        "modules": [
+          "button",
+          "post-grid",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About Us",
         "thumbnail": "prebuilt-websites/handyman/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/handyman/demo-2/thumbnail-small.webp",
-        "v": "d6757869"
+        "v": "d6757869",
+        "modules": [
+          "breadcrumb",
+          "team-overlay-card",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Services",
         "thumbnail": "prebuilt-websites/handyman/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/handyman/demo-3/thumbnail-small.webp",
-        "v": "7c8c5614"
+        "v": "7c8c5614",
+        "modules": [
+          "breadcrumb",
+          "button"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Service Details",
         "thumbnail": "prebuilt-websites/handyman/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/handyman/demo-4/thumbnail-small.webp",
-        "v": "e9ed48a2"
+        "v": "e9ed48a2",
+        "modules": [
+          "breadcrumb"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Projects",
         "thumbnail": "prebuilt-websites/handyman/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/handyman/demo-5/thumbnail-small.webp",
-        "v": "4e7e376d"
+        "v": "4e7e376d",
+        "modules": [
+          "breadcrumb"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Project Details",
         "thumbnail": "prebuilt-websites/handyman/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/handyman/demo-6/thumbnail-small.webp",
-        "v": "87e779e2"
+        "v": "87e779e2",
+        "modules": [
+          "breadcrumb"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Gallery",
         "thumbnail": "prebuilt-websites/handyman/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/handyman/demo-7/thumbnail-small.webp",
-        "v": "3f7ab459"
+        "v": "3f7ab459",
+        "modules": [
+          "breadcrumb",
+          "masonry-gallery"
+        ]
       },
       {
         "demo": "demo-8",
         "title": "Contact Us",
         "thumbnail": "prebuilt-websites/handyman/demo-8/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/handyman/demo-8/thumbnail-small.webp",
-        "v": "86b5587e"
+        "v": "86b5587e",
+        "modules": [
+          "breadcrumb"
+        ]
       }
     ],
     "prebuilt-websites__hosting": [
@@ -6787,63 +7550,97 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/hosting/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/hosting/demo-1/thumbnail-small.webp",
-        "v": "33f3de65"
+        "v": "33f3de65",
+        "modules": [
+          "advance-counter",
+          "button",
+          "content-toggle",
+          "next-faq",
+          "next-gradient-text",
+          "rating",
+          "rotating-text"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/hosting/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/hosting/demo-2/thumbnail-small.webp",
-        "v": "24072126"
+        "v": "24072126",
+        "modules": [
+          "button"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Services",
         "thumbnail": "prebuilt-websites/hosting/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/hosting/demo-3/thumbnail-small.webp",
-        "v": "c4137482"
+        "v": "c4137482",
+        "modules": [
+          "button"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Service Details",
         "thumbnail": "prebuilt-websites/hosting/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/hosting/demo-4/thumbnail-small.webp",
-        "v": "957dfea0"
+        "v": "957dfea0",
+        "modules": [
+          "button"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Projects",
         "thumbnail": "prebuilt-websites/hosting/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/hosting/demo-5/thumbnail-small.webp",
-        "v": "69b853ac"
+        "v": "69b853ac",
+        "modules": [
+          "image-hover-box"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Project Details",
         "thumbnail": "prebuilt-websites/hosting/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/hosting/demo-6/thumbnail-small.webp",
-        "v": "280f6beb"
+        "v": "280f6beb",
+        "modules": [
+          "advance-counter",
+          "button"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Pricing",
         "thumbnail": "prebuilt-websites/hosting/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/hosting/demo-7/thumbnail-small.webp",
-        "v": "051e05c4"
+        "v": "051e05c4",
+        "modules": [
+          "button",
+          "content-toggle",
+          "next-gradient-text"
+        ]
       },
       {
         "demo": "demo-8",
         "title": "Blog",
         "thumbnail": "prebuilt-websites/hosting/demo-8/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/hosting/demo-8/thumbnail-small.webp",
-        "v": "e5722802"
+        "v": "e5722802",
+        "modules": [
+          "button"
+        ]
       },
       {
         "demo": "demo-9",
         "title": "Blog Details",
         "thumbnail": "prebuilt-websites/hosting/demo-9/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/hosting/demo-9/thumbnail-small.webp",
-        "v": "3e6fd0ee"
+        "v": "3e6fd0ee",
+        "modules": []
       }
     ],
     "prebuilt-websites__law": [
@@ -6852,42 +7649,84 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/law/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/law/demo-1/thumbnail-small.webp",
-        "v": "d7ab3528"
+        "v": "d7ab3528",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/law/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/law/demo-2/thumbnail-small.webp",
-        "v": "51cc0cfb"
+        "v": "51cc0cfb",
+        "modules": [
+          "button",
+          "floating-elements",
+          "image-accordion",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Services",
         "thumbnail": "prebuilt-websites/law/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/law/demo-3/thumbnail-small.webp",
-        "v": "0b5b4e57"
+        "v": "0b5b4e57",
+        "modules": [
+          "button",
+          "floating-elements",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Services Details",
         "thumbnail": "prebuilt-websites/law/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/law/demo-4/thumbnail-small.webp",
-        "v": "fb8b91d5"
+        "v": "fb8b91d5",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Blog",
         "thumbnail": "prebuilt-websites/law/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/law/demo-5/thumbnail-small.webp",
-        "v": "22f951cf"
+        "v": "22f951cf",
+        "modules": [
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/law/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/law/demo-6/thumbnail-small.webp",
-        "v": "76f42ff0"
+        "v": "76f42ff0",
+        "modules": [
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "prebuilt-websites__marketing-agency": [
@@ -6896,35 +7735,63 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/marketing-agency/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/marketing-agency/demo-1/thumbnail-small.webp",
-        "v": "39cf1e1b"
+        "v": "39cf1e1b",
+        "modules": [
+          "advance-counter",
+          "dual-button",
+          "image-accordion",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "post-grid",
+          "throwable-items"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/marketing-agency/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/marketing-agency/demo-2/thumbnail-small.webp",
-        "v": "c40e781c"
+        "v": "c40e781c",
+        "modules": [
+          "advance-counter",
+          "dual-button",
+          "next-text-multi-heading",
+          "team-overlay-card",
+          "text-marquee"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Our Services",
         "thumbnail": "prebuilt-websites/marketing-agency/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/marketing-agency/demo-3/thumbnail-small.webp",
-        "v": "c11185ba"
+        "v": "c11185ba",
+        "modules": [
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Our Project",
         "thumbnail": "prebuilt-websites/marketing-agency/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/marketing-agency/demo-4/thumbnail-small.webp",
-        "v": "5492a851"
+        "v": "5492a851",
+        "modules": [
+          "image-hover-box",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/marketing-agency/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/marketing-agency/demo-5/thumbnail-small.webp",
-        "v": "54447ba0"
+        "v": "54447ba0",
+        "modules": [
+          "next-text-multi-heading",
+          "text-marquee"
+        ]
       }
     ],
     "prebuilt-websites__medical": [
@@ -6933,49 +7800,94 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/medical/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/medical/demo-1/thumbnail-small.webp",
-        "v": "8cdaabc1"
+        "v": "8cdaabc1",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/medical/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/medical/demo-2/thumbnail-small.webp",
-        "v": "0ebf3227"
+        "v": "0ebf3227",
+        "modules": [
+          "dual-button",
+          "floating-elements",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Services",
         "thumbnail": "prebuilt-websites/medical/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/medical/demo-3/thumbnail-small.webp",
-        "v": "419d8287"
+        "v": "419d8287",
+        "modules": [
+          "button",
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Gallery",
         "thumbnail": "prebuilt-websites/medical/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/medical/demo-4/thumbnail-small.webp",
-        "v": "30dd4a1b"
+        "v": "30dd4a1b",
+        "modules": [
+          "floating-elements",
+          "masonry-gallery",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Doctors",
         "thumbnail": "prebuilt-websites/medical/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/medical/demo-5/thumbnail-small.webp",
-        "v": "7a1c3ec7"
+        "v": "7a1c3ec7",
+        "modules": [
+          "button"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Profile",
         "thumbnail": "prebuilt-websites/medical/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/medical/demo-6/thumbnail-small.webp",
-        "v": "fe7275f2"
+        "v": "fe7275f2",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "image-accordion",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/medical/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/medical/demo-7/thumbnail-small.webp",
-        "v": "ea5b7c4b"
+        "v": "ea5b7c4b",
+        "modules": [
+          "button",
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "prebuilt-websites__realio": [
@@ -6984,42 +7896,70 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/realio/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/realio/demo-1/thumbnail-small.webp",
-        "v": "80715874"
+        "v": "80715874",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "ajax-search",
+          "button",
+          "filterable-cpt",
+          "post-carousel"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/realio/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/realio/demo-2/thumbnail-small.webp",
-        "v": "e31f564a"
+        "v": "e31f564a",
+        "modules": [
+          "button",
+          "next-faq",
+          "next-team-overlay",
+          "rotating-text"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Property Details",
         "thumbnail": "prebuilt-websites/realio/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/realio/demo-4/thumbnail-small.webp",
-        "v": "b04a091d"
+        "v": "b04a091d",
+        "modules": [
+          "advanced-icon",
+          "next-faq"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Agent",
         "thumbnail": "prebuilt-websites/realio/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/realio/demo-5/thumbnail-small.webp",
-        "v": "5bbf6d5f"
+        "v": "5bbf6d5f",
+        "modules": [
+          "next-team-overlay"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Agent Details",
         "thumbnail": "prebuilt-websites/realio/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/realio/demo-6/thumbnail-small.webp",
-        "v": "3947b1ce"
+        "v": "3947b1ce",
+        "modules": [
+          "advanced-icon",
+          "post-carousel"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/realio/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/realio/demo-7/thumbnail-small.webp",
-        "v": "d0971add"
+        "v": "d0971add",
+        "modules": [
+          "advanced-icon"
+        ]
       }
     ],
     "prebuilt-websites__roofing": [
@@ -7028,63 +7968,119 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/roofing/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/roofing/demo-1/thumbnail-small.webp",
-        "v": "90460d23"
+        "v": "90460d23",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "image-hover-box",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "post-carousel",
+          "testimonial-slider"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About Us",
         "thumbnail": "prebuilt-websites/roofing/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/roofing/demo-2/thumbnail-small.webp",
-        "v": "350c207f"
+        "v": "350c207f",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "next-blurb",
+          "next-step-flow",
+          "next-team-overlay",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-3",
         "title": "Service",
         "thumbnail": "prebuilt-websites/roofing/demo-3/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/roofing/demo-3/thumbnail-small.webp",
-        "v": "33d3c152"
+        "v": "33d3c152",
+        "modules": [
+          "button",
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Service Details",
         "thumbnail": "prebuilt-websites/roofing/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/roofing/demo-4/thumbnail-small.webp",
-        "v": "2d2610e0"
+        "v": "2d2610e0",
+        "modules": [
+          "button",
+          "feature-list",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Our Projects",
         "thumbnail": "prebuilt-websites/roofing/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/roofing/demo-5/thumbnail-small.webp",
-        "v": "5dc118d0"
+        "v": "5dc118d0",
+        "modules": [
+          "button",
+          "image-hover-box",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Project Details",
         "thumbnail": "prebuilt-websites/roofing/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/roofing/demo-6/thumbnail-small.webp",
-        "v": "d31f2625"
+        "v": "d31f2625",
+        "modules": [
+          "button",
+          "feature-list",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Our Pricing",
         "thumbnail": "prebuilt-websites/roofing/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/roofing/demo-7/thumbnail-small.webp",
-        "v": "cf1cd42d"
+        "v": "cf1cd42d",
+        "modules": [
+          "button",
+          "feature-list",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-8",
         "title": "Our Blogs",
         "thumbnail": "prebuilt-websites/roofing/demo-8/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/roofing/demo-8/thumbnail-small.webp",
-        "v": "6b4e55be"
+        "v": "6b4e55be",
+        "modules": [
+          "button",
+          "next-text-multi-heading",
+          "post-carousel"
+        ]
       },
       {
         "demo": "demo-9",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/roofing/demo-9/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/roofing/demo-9/thumbnail-small.webp",
-        "v": "135b70a8"
+        "v": "135b70a8",
+        "modules": [
+          "button",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "prebuilt-websites__solar": [
@@ -7093,42 +8089,84 @@
         "title": "Home",
         "thumbnail": "prebuilt-websites/solar/demo-1/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/solar/demo-1/thumbnail-small.webp",
-        "v": "f54b5eeb"
+        "v": "f54b5eeb",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "post-carousel",
+          "testimonial-slider",
+          "text-highlight"
+        ]
       },
       {
         "demo": "demo-2",
         "title": "About",
         "thumbnail": "prebuilt-websites/solar/demo-2/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/solar/demo-2/thumbnail-small.webp",
-        "v": "4f0fc4c5"
+        "v": "4f0fc4c5",
+        "modules": [
+          "button",
+          "floating-elements",
+          "image-accordion",
+          "next-blurb",
+          "next-text-multi-heading",
+          "post-carousel",
+          "text-stroke"
+        ]
       },
       {
         "demo": "demo-4",
         "title": "Project",
         "thumbnail": "prebuilt-websites/solar/demo-4/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/solar/demo-4/thumbnail-small.webp",
-        "v": "9b5669de"
+        "v": "9b5669de",
+        "modules": [
+          "button",
+          "floating-elements",
+          "masonry-gallery",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-5",
         "title": "Gallery",
         "thumbnail": "prebuilt-websites/solar/demo-5/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/solar/demo-5/thumbnail-small.webp",
-        "v": "4823eca0"
+        "v": "4823eca0",
+        "modules": [
+          "button",
+          "floating-elements",
+          "masonry-gallery",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-6",
         "title": "Blog",
         "thumbnail": "prebuilt-websites/solar/demo-6/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/solar/demo-6/thumbnail-small.webp",
-        "v": "b1587ee8"
+        "v": "b1587ee8",
+        "modules": [
+          "button",
+          "floating-elements",
+          "next-text-multi-heading"
+        ]
       },
       {
         "demo": "demo-7",
         "title": "Contact",
         "thumbnail": "prebuilt-websites/solar/demo-7/thumbnail.webp",
         "thumbnail_small": "prebuilt-websites/solar/demo-7/thumbnail-small.webp",
-        "v": "6e2a189c"
+        "v": "6e2a189c",
+        "modules": [
+          "floating-elements",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ]
   }
