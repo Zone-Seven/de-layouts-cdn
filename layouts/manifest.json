@@ -40,7 +40,51 @@
         "text-divider",
         "text-stroke",
         "timeline"
-      ]
+      ],
+      "labels": {
+        "expanding-cta": "Expanding CTA",
+        "tablepress-styler": "TablePress Styler",
+        "svg-animator": "SVG Animator",
+        "paypal-payment-button": "PayPal Payment Button"
+      },
+      "demo_urls": {
+        "expanding-cta": "https://demo.diviessential.com/expanding-cta/",
+        "table-of-contents": "https://demo.diviessential.com/table-of-contents/",
+        "breadcrumb": "https://demo.diviessential.com/breadcrumb/",
+        "tablepress-styler": "https://demo.diviessential.com/table-press-styler/",
+        "post-grid": "https://demo.diviessential.com/post-grid/",
+        "calendar-events": "https://demo.diviessential.com/divi-event-calendar/",
+        "ajax-search": "https://demo.diviessential.com/ajax-search/",
+        "comparison-list": "https://demo.diviessential.com/comparison-list/",
+        "inline-content": "https://demo.diviessential.com/inline-content/",
+        "advance-counter": "https://demo.diviessential.com/advanced-counter/",
+        "svg-animator": "https://demo.diviessential.com/svg-animator/",
+        "paypal-payment-button": "https://demo.diviessential.com/paypal-payment-button/",
+        "advanced-chart": "https://demo.diviessential.com/advanced-chart-module/",
+        "stripe-payment-button": "https://demo.diviessential.com/stripe-button/",
+        "gravity-forms-styler": "https://demo.diviessential.com/gravity-form/",
+        "contact-form-7-styler": "https://demo.diviessential.com/divi-contact-form-7/",
+        "data-table": "https://demo.diviessential.com/data-table/",
+        "advanced-tab": "https://demo.diviessential.com/advanced-tab-pack-1/",
+        "business-hour": "https://diviessential.com/divi-business-hour/",
+        "content-toggle": "https://demo.diviessential.com/content-toggle-pack-1/",
+        "dual-button": "https://diviessential.com/divi-dual-button/",
+        "feature-list": "https://diviessential.com/divi-feature-list/",
+        "gradient-text": "https://diviessential.com/divi-gradient-text/",
+        "text-mask": "https://diviessential.com/divi-text-mask/",
+        "divi-lottie": "https://diviessential.com/divi-lottie/#lottie-design",
+        "minimal-image": "https://diviessential.com/divi-minimal-image-hover-effect/",
+        "multi-heading": "https://diviessential.com/divi-multi-heading/",
+        "single-button": "https://diviessential.com/divi-next-button/",
+        "price-list": "https://diviessential.com/divi-price-list/",
+        "next-divider": "https://diviessential.com/divi-next-divider/#divi-next-divider-demo",
+        "promo-box": "https://diviessential.com/next-promo-box/",
+        "divi-rating": "https://diviessential.com/divi-rating/",
+        "divi-review": "https://diviessential.com/divi-review/",
+        "text-divider": "https://diviessential.com/divi-text-divider/#divi-text-divider-demo",
+        "text-stroke": "https://diviessential.com/divi-text-stroke/",
+        "timeline": "https://diviessential.com/divi-timeline/"
+      }
     },
     {
       "slug": "animated",
@@ -85,7 +129,52 @@
         "text-stroke-motion",
         "text-tilt-effect",
         "ultimate-image-hover"
-      ]
+      ],
+      "labels": {
+        "3d-globe-map": "3D Globe Map",
+        "3d-flip-box": "3D Flip Box"
+      },
+      "demo_urls": {
+        "spinning-wheel": "https://demo.diviessential.com/spinning-wheel/",
+        "video-gallery": "https://demo.diviessential.com/video-gallery/",
+        "skill-bars": "https://demo.diviessential.com/skill-bar/",
+        "text-marquee": "https://demo.diviessential.com/text-marquee/",
+        "rotating-text": "https://demo.diviessential.com/rotating-text/",
+        "advanced-video": "https://demo.diviessential.com/advanced-video-player/",
+        "solar-orbit": "https://demo.diviessential.com/divi-solar-orbit/",
+        "scrolling-zoom-gallery": "https://demo.diviessential.com/scrolling-zoom-gallery/",
+        "news-ticker": "https://demo.diviessential.com/news-ticker/",
+        "3d-globe-map": "https://demo.diviessential.com/3d-globe-map/",
+        "throwable-items": "https://demo.diviessential.com/throwable-items/",
+        "scrolling-text": "https://demo.diviessential.com/text-scroll/",
+        "audio-player": "https://demo.diviessential.com/advanced-audio-player/",
+        "stacked-images": "https://demo.diviessential.com/stacked-images/",
+        "interactive-circle": "https://demo.diviessential.com/interactive-cirlce/",
+        "countdown-timer": "https://demo.diviessential.com/time-countdown/",
+        "before-after": "https://diviessential.com/divi-before-after-module/",
+        "circular-image": "https://diviessential.com/divi-circular-image-effect/#circular-effect-1",
+        "flip-box": "https://diviessential.com/divi-flip-box/#layoutone",
+        "3d-flip-box": "https://diviessential.com/3d-flip-box/#layoutnew",
+        "floating-element": "https://diviessential.com/divi-floating-elements/",
+        "glitch-text": "https://diviessential.com/divi-glitch-text/",
+        "divi-hotspot": "https://diviessential.com/divi-hotspot/#demolayouts",
+        "image-accordion": "https://diviessential.com/divi-image-accordion/",
+        "image-hover-box": "https://diviessential.com/divi-image-hover-box-effect/",
+        "image-icon-effect": "https://diviessential.com/divi-image-icon-effect/",
+        "image-reveal": "https://diviessential.com/divi-image-reveal/",
+        "image-scroll-effect": "https://diviessential.com/divi-image-scroll-effect/",
+        "masonry-gallery": "https://diviessential.com/masonry-demos/",
+        "image-magnifier": "https://diviessential.com/image-magnifier-demos/",
+        "advanced-blurb": "https://diviessential.com/divi-next-blurb/#download",
+        "step-flow": "https://diviessential.com/step-flow/",
+        "text-animation": "https://demo.diviessential.com/text-animation-effects/",
+        "text-color-motion": "https://diviessential.com/divi-text-color-motion/",
+        "text-highlight": "https://diviessential.com/divi-text-highlight/",
+        "text-hover-highlight": "https://diviessential.com/divi-text-hover-highlight/",
+        "text-stroke-motion": "https://diviessential.com/divi-text-stroke-motion/",
+        "text-tilt-effect": "https://diviessential.com/divi-text-tilt/",
+        "ultimate-image-hover": "https://diviessential.com/divi-ultimate-image-effect/"
+      }
     },
     {
       "slug": "carousel",
@@ -100,7 +189,21 @@
         "logo-carousel",
         "testimonial-carousel",
         "product-carousel"
-      ]
+      ],
+      "labels": {
+        "3d-cube-slider": "3D Cube Slider"
+      },
+      "demo_urls": {
+        "scroll-stacked-cards": "https://demo.diviessential.com/scroll-stacking-cards/",
+        "logo-tree": "https://demo.diviessential.com/logo-tree/",
+        "3d-cube-slider": "https://diviessential.com/divi-3d-cube-slider/",
+        "divi-carousel": "https://diviessential.com/divi-carousel/#divi-carousel-demo",
+        "post-carousel": "https://diviessential.com/divi-post-carousel/#post-carousel-demo",
+        "gallery-slider": "https://diviessential.com/divi-gallery-slider/#gallery-slider-demo",
+        "logo-carousel": "https://diviessential.com/divi-logo-carousel/",
+        "testimonial-carousel": "https://diviessential.com/divi-testimonial-carousel/#demo_one",
+        "product-carousel": "https://demo.diviessential.com/divi-product-carousel/"
+      }
     },
     {
       "slug": "team",
@@ -111,7 +214,14 @@
         "next-person",
         "team-social-reveal",
         "team-overlay-card"
-      ]
+      ],
+      "demo_urls": {
+        "team-member-overlay": "https://diviessential.com/divi-team-member-overlay/",
+        "creative-team": "https://diviessential.com/divi-creative-team/",
+        "next-person": "https://diviessential.com/divi-next-person/",
+        "team-social-reveal": "https://diviessential.com/divi-team-social-reveal/",
+        "team-overlay-card": "https://diviessential.com/divi-team-overlay-card/"
+      }
     },
     {
       "slug": "social-media",
@@ -127,7 +237,19 @@
         "facebook-like",
         "facebook-page",
         "facebook-share"
-      ]
+      ],
+      "demo_urls": {
+        "instagram-carousel": "https://demo.diviessential.com/instagram-feed-carousel/",
+        "social-share-buttons": "https://demo.diviessential.com/social-share-button/",
+        "x-timeline": "https://diviessential.com/divi-x-timeline/",
+        "x-post": "https://diviessential.com/divi-x-post/",
+        "x-follow": "https://diviessential.com/divi-x-follow/",
+        "facebook-embedded-post": "https://diviessential.com/divi-facebook-embedded-post/",
+        "facebook-embedded-video": "https://diviessential.com/divi-facebook-embedded-video/",
+        "facebook-like": "https://diviessential.com/divi-facebook-like/",
+        "facebook-page": "https://diviessential.com/divi-facebook-page/",
+        "facebook-share": "https://diviessential.com/divi-facebook-share/"
+      }
     },
     {
       "slug": "starter-templates",
@@ -168,7 +290,388 @@
         "tour-place",
         "travel",
         "web-services"
-      ]
+      ],
+      "industries": {
+        "agency": "Agency",
+        "agency-2": "Agency",
+        "barber": "Barber",
+        "bio-1": "Bio",
+        "blackhat": "Gaming",
+        "child-educare": "Education",
+        "clean": "Handyman Services",
+        "coffee-shop": "Coffee Shop",
+        "construction": "Construction",
+        "corporate": "Corporate",
+        "crypto": "Crypto",
+        "digital-agency": "Agency",
+        "digital-marketing": "Digital Marketing",
+        "educare": "Education",
+        "finance": "Finance",
+        "fitness": "Fitness",
+        "gojob": "Career Services",
+        "holograph": "Architecture",
+        "hosting": "Hosting",
+        "law-firm": "Law Firm",
+        "marketing": "Marketing",
+        "nft": "Crypto",
+        "personal-portfolio": "Personal Portfolio",
+        "pet-adopt": "Pet",
+        "photography": "Photography",
+        "plumbo": "Handyman Services",
+        "portfolio-1": "Portfolio",
+        "product": "E-Commerce",
+        "product-2": "E-Commerce",
+        "real-estate": "Real Estate",
+        "single-product": "Single Product",
+        "techie": "Technology",
+        "tour-place": "Tourism",
+        "travel": "Tourism",
+        "web-services": "Agency"
+      },
+      "demo_urls": {
+        "agency": "https://diviessential.com/starter-templates/agency/",
+        "agency-2": "https://diviessential.com/agency/",
+        "barber": "https://diviessential.com/barber/",
+        "bio-1": "https://diviessential.com/bio/",
+        "blackhat": "https://diviessential.com/blackhat-layout-design/",
+        "child-educare": "https://diviessential.com/child-educare/",
+        "clean": "https://diviessential.com/starter-layouts/clean/",
+        "coffee-shop": "https://diviessential.com/coffee-shop/",
+        "construction": "https://diviessential.com/construction/",
+        "corporate": "https://diviessential.com/corporate/",
+        "crypto": "https://diviessential.com/crypto-layout-design/",
+        "digital-agency": "https://diviessential.com/digital-agency/",
+        "digital-marketing": "https://diviessential.com/digital-marketing-layout-design/",
+        "educare": "https://diviessential.com/starter-layouts/educare/",
+        "finance": "https://diviessential.com/finance/",
+        "fitness": "https://diviessential.com/fitness-layout-design/",
+        "gojob": "https://diviessential.com/gojob-layout-design/",
+        "holograph": "https://diviessential.com/holograph-layout-design/",
+        "hosting": "https://diviessential.com/hosting/",
+        "law-firm": "https://diviessential.com/law-firm/",
+        "marketing": "https://diviessential.com/marketing/",
+        "nft": "https://diviessential.com/nft-layout-design/",
+        "personal-portfolio": "https://diviessential.com/personal-portfolio/",
+        "pet-adopt": "https://diviessential.com/pet-adopt/",
+        "photography": "https://diviessential.com/photography/",
+        "plumbo": "https://diviessential.com/plumbo/",
+        "portfolio-1": "https://diviessential.com/starter-layouts/portfolio/",
+        "product": "https://diviessential.com/starter-layouts/product/",
+        "real-estate": "https://diviessential.com/real-estate/",
+        "single-product": "https://diviessential.com/single-product/",
+        "techie": "https://diviessential.com/techie-layout/",
+        "tour-place": "https://diviessential.com/tour-place-layout-design/",
+        "travel": "https://diviessential.com/starter-layouts/travel/",
+        "web-services": "https://diviessential.com/web-services/"
+      },
+      "about": {
+        "agency": {
+          "text": "A one-page Divi homepage for web and creative agencies. It introduces your team and services, then backs them up with case studies, recent projects and client reviews.",
+          "perfect_for": [
+            "Web Agencies",
+            "Creative Studios",
+            "Design Teams",
+            "Startups"
+          ]
+        },
+        "agency-2": {
+          "text": "A bold one-page Divi homepage for business and marketing agencies. It covers your services, process, team and latest projects, and closes with client stories and news.",
+          "perfect_for": [
+            "Creative Agencies",
+            "Marketing Agencies",
+            "Branding Studios",
+            "Business Consultants"
+          ]
+        },
+        "barber": {
+          "text": "A dark one-page Divi homepage for barber shops. It lists your services and prices, introduces your barbers and shows your best cuts in a gallery.",
+          "perfect_for": [
+            "Barber Shops",
+            "Men's Salons",
+            "Hair Stylists",
+            "Grooming Studios"
+          ]
+        },
+        "bio-1": {
+          "text": "A one-page Divi homepage for designers and freelancers. It presents who you are, what you do and your selected work, with a timeline for your education and experience.",
+          "perfect_for": [
+            "UI/UX Designers",
+            "Freelancers",
+            "Photographers",
+            "Creative Professionals"
+          ]
+        },
+        "blackhat": {
+          "text": "A neon one-page Divi homepage for gaming brands. It highlights popular games, introduces top players and ends with reviews and a newsletter sign-up.",
+          "perfect_for": [
+            "Game Studios",
+            "Gaming Communities",
+            "Esports Teams",
+            "Game Stores"
+          ]
+        },
+        "child-educare": {
+          "text": "A friendly one-page Divi homepage for children's education. It presents your programs and popular courses, introduces the teachers and shares parent reviews and blog posts.",
+          "perfect_for": [
+            "Preschools",
+            "Child Care Centers",
+            "Online Kids' Courses",
+            "Tutors"
+          ]
+        },
+        "clean": {
+          "text": "A one-page Divi homepage for cleaning companies. It explains your services and booking steps, and shows finished work, your team and client reviews.",
+          "perfect_for": [
+            "Cleaning Companies",
+            "House Cleaners",
+            "Office Cleaning Services",
+            "Maid Services"
+          ]
+        },
+        "coffee-shop": {
+          "text": "A warm one-page Divi homepage for coffee shops. It puts your menu and prices up front, tells the story of your café and promotes your events.",
+          "perfect_for": [
+            "Coffee Shops",
+            "Cafés",
+            "Coffee Roasters",
+            "Bakeries"
+          ]
+        },
+        "construction": {
+          "text": "A one-page Divi homepage for construction companies. It presents your services, key numbers and completed projects, with client testimonials and a quote request banner.",
+          "perfect_for": [
+            "Construction Companies",
+            "Building Contractors",
+            "Renovation Services",
+            "Architects"
+          ]
+        },
+        "corporate": {
+          "text": "A clean one-page Divi homepage for corporate and consulting businesses. It walks visitors through your services, working process, projects and team, and answers common questions in an FAQ.",
+          "perfect_for": [
+            "Consulting Firms",
+            "Corporate Businesses",
+            "IT Companies",
+            "B2B Services"
+          ]
+        },
+        "crypto": {
+          "text": "A one-page Divi homepage for crypto and blockchain projects. It includes market tables, a roadmap timeline, a how-it-works section and team profiles.",
+          "perfect_for": [
+            "Crypto Projects",
+            "Blockchain Startups",
+            "Trading Platforms",
+            "Token Launches"
+          ]
+        },
+        "digital-agency": {
+          "text": "A colorful one-page Divi homepage for digital agencies. It covers your services, project gallery, team and working process, along with client reviews and blog posts.",
+          "perfect_for": [
+            "Digital Agencies",
+            "Web Design Studios",
+            "App Developers",
+            "SEO Agencies"
+          ]
+        },
+        "digital-marketing": {
+          "text": "A playful one-page Divi homepage for digital marketing agencies. It explains your services and how you work, then adds client reviews, your team and a newsletter sign-up.",
+          "perfect_for": [
+            "Digital Marketing Agencies",
+            "Social Media Teams",
+            "SEO Consultants",
+            "Content Agencies"
+          ]
+        },
+        "educare": {
+          "text": "A one-page Divi homepage for online learning. It organizes your course categories and popular classes, shows how to enroll and adds a gallery and student reviews.",
+          "perfect_for": [
+            "Online Course Creators",
+            "Training Centers",
+            "Coaching Academies",
+            "E-Learning Startups"
+          ]
+        },
+        "finance": {
+          "text": "A one-page Divi homepage for personal finance products. It explains your features with dashboard visuals and includes pricing plans, an FAQ and client reviews.",
+          "perfect_for": [
+            "Finance Apps",
+            "Fintech Startups",
+            "Budgeting Tools",
+            "Financial Advisors"
+          ]
+        },
+        "fitness": {
+          "text": "A high-energy one-page Divi homepage for gyms and trainers. It presents your classes, membership prices and trainers, with a video section and member reviews.",
+          "perfect_for": [
+            "Gyms",
+            "Personal Trainers",
+            "Fitness Studios",
+            "Bodybuilding Clubs"
+          ]
+        },
+        "gojob": {
+          "text": "A one-page Divi homepage for job and recruitment websites. It shows job categories and open positions, builds trust with partner logos and shares user reviews.",
+          "perfect_for": [
+            "Recruitment Agencies",
+            "Job Boards",
+            "Career Services",
+            "Staffing Companies"
+          ]
+        },
+        "holograph": {
+          "text": "A one-page Divi homepage for architecture and design studios. It presents your services and latest projects in an editorial layout, with team profiles and client reviews.",
+          "perfect_for": [
+            "Architecture Studios",
+            "Interior Designers",
+            "Creative Studios",
+            "Product Designers"
+          ]
+        },
+        "hosting": {
+          "text": "A one-page Divi homepage for web hosting companies. It explains your hosting types and key features, compares pricing plans and closes with customer feedback.",
+          "perfect_for": [
+            "Web Hosting Providers",
+            "VPS & Cloud Services",
+            "Domain Sellers",
+            "IT Companies"
+          ]
+        },
+        "law-firm": {
+          "text": "A one-page Divi homepage for law firms. It covers your practice areas, process and attorneys, and shows the cases you have handled.",
+          "perfect_for": [
+            "Law Firms",
+            "Attorneys",
+            "Legal Consultants",
+            "Notaries"
+          ]
+        },
+        "marketing": {
+          "text": "A dark one-page Divi homepage for marketing agencies. It lists your services in numbered rows and shows recent work, a video, client feedback and blog posts.",
+          "perfect_for": [
+            "Marketing Agencies",
+            "SEO & PPC Teams",
+            "Branding Studios",
+            "Marketing Consultants"
+          ]
+        },
+        "nft": {
+          "text": "A one-page Divi homepage for NFT and digital art marketplaces. It features trending and new items, top sellers and a gallery of popular creators.",
+          "perfect_for": [
+            "NFT Marketplaces",
+            "Digital Artists",
+            "NFT Collections",
+            "Web3 Startups"
+          ]
+        },
+        "personal-portfolio": {
+          "text": "A one-page Divi homepage for marketing professionals. It presents your skills, services and best work, with testimonials and a contact form.",
+          "perfect_for": [
+            "Marketing Consultants",
+            "Freelancers",
+            "Brand Strategists",
+            "Social Media Managers"
+          ]
+        },
+        "pet-adopt": {
+          "text": "A cheerful one-page Divi homepage for pet adoption. It shows the pets looking for a home, a photo gallery and your team, with a map of your locations.",
+          "perfect_for": [
+            "Animal Shelters",
+            "Pet Adoption Centers",
+            "Rescue Groups",
+            "Pet Shops"
+          ]
+        },
+        "photography": {
+          "text": "An elegant one-page Divi homepage for photographers. It combines a filterable gallery of your work with your services, a video section, client reviews and an FAQ.",
+          "perfect_for": [
+            "Wedding Photographers",
+            "Portrait Photographers",
+            "Videographers",
+            "Photo Studios"
+          ]
+        },
+        "plumbo": {
+          "text": "A one-page Divi homepage for plumbing companies. It explains your services and working process, and shows recent projects, your team and customer reviews.",
+          "perfect_for": [
+            "Plumbers",
+            "Heating & Cooling Services",
+            "Drain & Sewer Services",
+            "Home Repair Companies"
+          ]
+        },
+        "portfolio-1": {
+          "text": "A one-page Divi homepage for creative professionals. It introduces you and your services, maps your experience on a timeline and shows your best work in a gallery.",
+          "perfect_for": [
+            "Designers",
+            "Freelancers",
+            "Web Developers",
+            "Illustrators"
+          ]
+        },
+        "product": {
+          "text": "A one-page Divi homepage for launching a product. It shows features, a photo gallery and product stories in a clean layout, using headphones as the example.",
+          "perfect_for": [
+            "Product Launches",
+            "Electronics Brands",
+            "Audio Brands",
+            "Online Stores"
+          ]
+        },
+        "real-estate": {
+          "text": "A one-page Divi homepage for real estate businesses. It shows property types, listings and popular cities, and explains your process with client reviews to back it up.",
+          "perfect_for": [
+            "Real Estate Agencies",
+            "Property Agents",
+            "Property Developers",
+            "Rental Companies"
+          ]
+        },
+        "single-product": {
+          "text": "A one-page Divi homepage for selling a single product. It explains the benefits and ingredients, shows customer reviews and ends with a discount sign-up, using skincare as the example.",
+          "perfect_for": [
+            "Skincare Brands",
+            "Beauty Products",
+            "Organic Products",
+            "Single-Product Stores"
+          ]
+        },
+        "techie": {
+          "text": "A one-page Divi homepage for IT and technology companies. It covers your services, team and office locations, and shows client reviews and a gallery of past work.",
+          "perfect_for": [
+            "IT Companies",
+            "Tech Startups",
+            "Software Teams",
+            "Tech Support Services"
+          ]
+        },
+        "tour-place": {
+          "text": "An illustrated one-page Divi homepage for travel companies. It presents what you offer and your popular destinations, with a world map and traveler reviews.",
+          "perfect_for": [
+            "Tour Operators",
+            "Travel Agencies",
+            "Adventure Guides",
+            "Outdoor Brands"
+          ]
+        },
+        "travel": {
+          "text": "A one-page Divi homepage for travel agencies. It shows popular destinations, the benefits of booking with you, a photo gallery and a map of your global services.",
+          "perfect_for": [
+            "Travel Agencies",
+            "Tour Companies",
+            "Resorts",
+            "Travel Bloggers"
+          ]
+        },
+        "web-services": {
+          "text": "A one-page Divi homepage for digital product and web design agencies. It covers your services, process and finest work, with key numbers and an FAQ.",
+          "perfect_for": [
+            "Web Design Agencies",
+            "Product Design Studios",
+            "Web Developers",
+            "Creative Agencies"
+          ]
+        }
+      }
     },
     {
       "slug": "prebuilt-websites",
@@ -236,6 +739,343 @@
         "Contact Us": "Contact",
         "Property Details": "Property Details",
         "Property Listing": "Property Listing"
+      },
+      "labels": {
+        "ai": "AI",
+        "consult": "Consulting",
+        "realio": "Real Estate"
+      },
+      "demo_urls": {
+        "agency": "https://theme-agency.diviessential.com/",
+        "ai": "https://theme-ai.diviessential.com/",
+        "consult": "https://theme-consult.diviessential.com/",
+        "fitness": "https://theme-fitness.diviessential.com/",
+        "garage": "https://theme-garage.diviessential.com/",
+        "garden": "https://theme-garden.diviessential.com/",
+        "handyman": "https://theme-handyman.diviessential.com/",
+        "hosting": "https://theme-hosting.diviessential.com/",
+        "law": "https://theme-law.diviessential.com/",
+        "marketing-agency": "https://marketing-agency.diviessential.com/",
+        "medical": "https://theme-medical.diviessential.com/",
+        "realio": "https://theme-realio.diviessential.com/",
+        "roofing": "https://roofing.diviessential.com/",
+        "solar": "https://theme-solar.diviessential.com/",
+        "agency/demo-1": "https://theme-agency.diviessential.com/",
+        "agency/demo-2": "https://theme-agency.diviessential.com/about/",
+        "agency/demo-3": "https://theme-agency.diviessential.com/projects/",
+        "agency/demo-4": "https://theme-agency.diviessential.com/contact/",
+        "ai/demo-1": "https://theme-ai.diviessential.com/",
+        "ai/demo-2": "https://theme-ai.diviessential.com/about/",
+        "ai/demo-3": "https://theme-ai.diviessential.com/services/",
+        "ai/demo-4": "https://theme-ai.diviessential.com/services-details/",
+        "ai/demo-5": "https://theme-ai.diviessential.com/projects/",
+        "ai/demo-6": "https://theme-ai.diviessential.com/project-details/",
+        "ai/demo-7": "https://theme-ai.diviessential.com/gallery/",
+        "ai/demo-8": "https://theme-ai.diviessential.com/contact/",
+        "consult/demo-1": "https://theme-consult.diviessential.com/",
+        "consult/demo-2": "https://theme-consult.diviessential.com/about/",
+        "consult/demo-3": "https://theme-consult.diviessential.com/services/",
+        "consult/demo-4": "https://theme-consult.diviessential.com/project-2/",
+        "consult/demo-5": "https://theme-consult.diviessential.com/project-details/",
+        "consult/demo-6": "https://theme-consult.diviessential.com/pricing/",
+        "consult/demo-7": "https://theme-consult.diviessential.com/blog/",
+        "consult/demo-8": "https://theme-consult.diviessential.com/blog-details/",
+        "consult/demo-9": "https://theme-consult.diviessential.com/contact/",
+        "fitness/demo-1": "https://theme-fitness.diviessential.com/",
+        "fitness/demo-2": "https://theme-fitness.diviessential.com/about/",
+        "fitness/demo-3": "https://theme-fitness.diviessential.com/services/",
+        "fitness/demo-4": "https://theme-fitness.diviessential.com/service-details/",
+        "fitness/demo-5": "https://theme-fitness.diviessential.com/trainer/",
+        "fitness/demo-6": "https://theme-fitness.diviessential.com/trainer-details/",
+        "fitness/demo-7": "https://theme-fitness.diviessential.com/pricing/",
+        "fitness/demo-8": "https://theme-fitness.diviessential.com/contact/",
+        "garage/demo-1": "https://theme-garage.diviessential.com/",
+        "garage/demo-2": "https://theme-garage.diviessential.com/about/",
+        "garage/demo-3": "https://theme-garage.diviessential.com/services/",
+        "garage/demo-4": "https://theme-garage.diviessential.com/services-details/",
+        "garage/demo-5": "https://theme-garage.diviessential.com/gallery/",
+        "garage/demo-6": "https://theme-garage.diviessential.com/team/",
+        "garage/demo-7": "https://theme-garage.diviessential.com/contact/",
+        "garden/demo-1": "https://theme-garden.diviessential.com/",
+        "garden/demo-2": "https://theme-garden.diviessential.com/about/",
+        "garden/demo-3": "https://theme-garden.diviessential.com/services/",
+        "garden/demo-4": "https://theme-garden.diviessential.com/project-details/",
+        "garden/demo-5": "https://theme-garden.diviessential.com/gallery/",
+        "garden/demo-6": "https://theme-garden.diviessential.com/contact/",
+        "handyman/demo-1": "https://theme-handyman.diviessential.com/",
+        "handyman/demo-3": "https://theme-handyman.diviessential.com/services/",
+        "handyman/demo-5": "https://theme-handyman.diviessential.com/projects/",
+        "handyman/demo-6": "https://theme-handyman.diviessential.com/project-details/",
+        "handyman/demo-7": "https://theme-handyman.diviessential.com/gallery/",
+        "handyman/demo-8": "https://theme-handyman.diviessential.com/contact-us/",
+        "handyman/demo-2": "https://theme-handyman.diviessential.com/about-us/",
+        "handyman/demo-4": "https://theme-handyman.diviessential.com/service-details/",
+        "hosting/demo-1": "https://theme-hosting.diviessential.com/",
+        "hosting/demo-2": "https://theme-hosting.diviessential.com/about/",
+        "hosting/demo-3": "https://theme-hosting.diviessential.com/services/",
+        "hosting/demo-4": "https://theme-hosting.diviessential.com/service-details/",
+        "hosting/demo-5": "https://theme-hosting.diviessential.com/projects/",
+        "hosting/demo-6": "https://theme-hosting.diviessential.com/project-details/",
+        "hosting/demo-7": "https://theme-hosting.diviessential.com/pricing/",
+        "hosting/demo-8": "https://theme-hosting.diviessential.com/blog/",
+        "hosting/demo-9": "https://theme-hosting.diviessential.com/blog-details/",
+        "law/demo-1": "https://theme-law.diviessential.com/",
+        "law/demo-2": "https://theme-law.diviessential.com/about/",
+        "law/demo-3": "https://theme-law.diviessential.com/services/",
+        "law/demo-4": "https://theme-law.diviessential.com/services-details/",
+        "law/demo-5": "https://theme-law.diviessential.com/blog/",
+        "law/demo-6": "https://theme-law.diviessential.com/contact/",
+        "marketing-agency/demo-1": "https://marketing-agency.diviessential.com/",
+        "marketing-agency/demo-2": "https://marketing-agency.diviessential.com/about/",
+        "marketing-agency/demo-3": "https://marketing-agency.diviessential.com/our-services/",
+        "marketing-agency/demo-4": "https://marketing-agency.diviessential.com/our-project/",
+        "marketing-agency/demo-5": "https://marketing-agency.diviessential.com/contact/",
+        "medical/demo-1": "https://theme-medical.diviessential.com/",
+        "medical/demo-2": "https://theme-medical.diviessential.com/about/",
+        "medical/demo-3": "https://theme-medical.diviessential.com/services/",
+        "medical/demo-4": "https://theme-medical.diviessential.com/gallery/",
+        "medical/demo-5": "https://theme-medical.diviessential.com/doctors/",
+        "medical/demo-6": "https://theme-medical.diviessential.com/profile/",
+        "medical/demo-7": "https://theme-medical.diviessential.com/contact/",
+        "realio/demo-1": "https://theme-realio.diviessential.com/",
+        "realio/demo-2": "https://theme-realio.diviessential.com/about/",
+        "realio/demo-4": "https://theme-realio.diviessential.com/property-details/",
+        "realio/demo-6": "https://theme-realio.diviessential.com/agent-details/",
+        "realio/demo-7": "https://theme-realio.diviessential.com/contact/",
+        "realio/demo-5": "https://theme-realio.diviessential.com/agent/",
+        "roofing/demo-1": "https://roofing.diviessential.com/",
+        "roofing/demo-2": "https://roofing.diviessential.com/about-us/",
+        "roofing/demo-3": "https://roofing.diviessential.com/service/",
+        "roofing/demo-4": "https://roofing.diviessential.com/service-details/",
+        "roofing/demo-5": "https://roofing.diviessential.com/our-projects/",
+        "roofing/demo-6": "https://roofing.diviessential.com/project-details/",
+        "roofing/demo-7": "https://roofing.diviessential.com/our-pricing/",
+        "roofing/demo-8": "https://roofing.diviessential.com/our-blogs/",
+        "roofing/demo-9": "https://roofing.diviessential.com/contact/",
+        "solar/demo-1": "https://theme-solar.diviessential.com/",
+        "solar/demo-2": "https://theme-solar.diviessential.com/solar-about/",
+        "solar/demo-4": "https://theme-solar.diviessential.com/solar-project/",
+        "solar/demo-5": "https://theme-solar.diviessential.com/solar-gallery/",
+        "solar/demo-6": "https://theme-solar.diviessential.com/solar-blog/",
+        "solar/demo-7": "https://theme-solar.diviessential.com/solar-contact/"
+      },
+      "details_urls": {
+        "agency": "https://diviessential.com/agency-full-website-single-details-page/",
+        "ai": "https://diviessential.com/ai-full-website-single-details-page/",
+        "consult": "https://diviessential.com/consult-full-website-single-details-page/",
+        "fitness": "https://diviessential.com/fitnessfull-website-single-details-page/",
+        "garage": "https://diviessential.com/garage-full-website-single-details-page/",
+        "garden": "https://diviessential.com/gardener-full-website-single-details-page/",
+        "handyman": "https://diviessential.com/handyman-full-website-single-details-page/",
+        "hosting": "https://diviessential.com/hosting-full-website-single-details-page/",
+        "law": "https://diviessential.com/law-full-website-single-details-page/",
+        "marketing-agency": "https://diviessential.com/marketing-full-website-single-details-page/",
+        "medical": "https://diviessential.com/medical-full-website-single-details-page/",
+        "realio": "https://diviessential.com/realio-full-website-single-details-page/",
+        "roofing": "https://diviessential.com/roofing-divi-prebuilt-website/",
+        "solar": "https://diviessential.com/solar-divi-prebuilt-website/"
+      },
+      "downloads": {
+        "agency": "https://diviessential.com/wp-content/uploads/2022/12/Agency-All-Layouts-Import.json",
+        "ai": "https://diviessential.com/wp-content/uploads/2022/12/Ai-All-Layouts-Import.json",
+        "consult": "https://diviessential.com/wp-content/uploads/2026/11/Consult-Pre-Built-Website.json",
+        "fitness": "https://diviessential.com/wp-content/uploads/2026/11/Fitness-Pre-Built-Website.json",
+        "garage": "https://diviessential.com/wp-content/uploads/2022/12/Garage-All-Layouts-Import.json",
+        "garden": "https://diviessential.com/wp-content/uploads/2023/01/Gardener-All-Layouts-Import.json",
+        "handyman": "https://diviessential.com/wp-content/uploads/2026/11/Hanyman-Pre-Built-Website.json",
+        "hosting": "https://diviessential.com/wp-content/uploads/2026/11/Hoisting-Pre-Built-Website.json",
+        "law": "https://diviessential.com/wp-content/uploads/2022/12/Law-All-Layouts-Import.json",
+        "marketing-agency": "https://diviessential.com/wp-content/uploads/2026/11/Marketing-Agency-Pre-Built-Website.json",
+        "medical": "https://diviessential.com/wp-content/uploads/2022/12/Medical-All-Layouts-Import.json",
+        "realio": "https://diviessential.com/wp-content/uploads/2026/11/Realio-Pre-Built-Website.json",
+        "roofing": "https://diviessential.com/wp-content/uploads/2025/10/Roofing-Pre-Built-Website.json",
+        "solar": "https://diviessential.com/wp-content/uploads/2025/02/Solar-prebuilt-website.json"
+      },
+      "about": {
+        "agency": {
+          "text": "A complete Divi website for web design and creative agencies. It introduces your team and services, shows your projects and gives new clients a clear way to contact you.",
+          "perfect_for": [
+            "Web Design Agencies",
+            "Creative Studios",
+            "Development Teams",
+            "Freelancers"
+          ],
+          "tags": [
+            "Agency",
+            "Creative"
+          ]
+        },
+        "ai": {
+          "text": "A complete Divi website for AI and technology companies. It covers your services, projects and gallery, with detail pages for explaining each solution in depth.",
+          "perfect_for": [
+            "AI Companies",
+            "Tech Startups",
+            "Software Teams",
+            "Robotics Firms"
+          ],
+          "tags": [
+            "Technology",
+            "AI"
+          ]
+        },
+        "consult": {
+          "text": "Consulting is a complete Divi website for consulting firms and advisors. It covers every page a service business needs, from a homepage built to win enquiries to services, case studies, pricing and a blog.",
+          "perfect_for": [
+            "Business Consultants",
+            "Advisory Firms",
+            "Business Coaches",
+            "Financial Advisors",
+            "Agencies"
+          ],
+          "tags": [
+            "Business",
+            "Consulting"
+          ]
+        },
+        "fitness": {
+          "text": "A complete Divi website for gyms and fitness businesses. It presents your classes and services, introduces your trainers and lays out your membership pricing.",
+          "perfect_for": [
+            "Gyms",
+            "Fitness Studios",
+            "Personal Trainers",
+            "Yoga & CrossFit Centres",
+            "Wellness Clubs"
+          ],
+          "tags": [
+            "Fitness",
+            "Health"
+          ]
+        },
+        "garage": {
+          "text": "A complete Divi website for garages and vehicle repair shops. It explains your services, introduces your team and shows your work in a gallery.",
+          "perfect_for": [
+            "Auto Repair Shops",
+            "Garages",
+            "Car Service Centers",
+            "Mechanics"
+          ],
+          "tags": [
+            "Automotive",
+            "Repair"
+          ]
+        },
+        "garden": {
+          "text": "A complete Divi website for gardening and landscaping businesses. It shows your services, finished projects and a gallery of the outdoor spaces you have created.",
+          "perfect_for": [
+            "Gardeners",
+            "Landscapers",
+            "Garden Designers",
+            "Garden Centers"
+          ],
+          "tags": [
+            "Gardening",
+            "Landscaping"
+          ]
+        },
+        "handyman": {
+          "text": "A complete Divi website for handyman and home repair services. It presents your services, completed projects and gallery, and makes it easy to get in touch.",
+          "perfect_for": [
+            "Handymen",
+            "Home Repair Services",
+            "Renovation Contractors",
+            "Maintenance Teams"
+          ],
+          "tags": [
+            "Home Services",
+            "Repair"
+          ]
+        },
+        "hosting": {
+          "text": "A complete Divi website for web hosting companies. It explains your services, compares your hosting plans and includes project and blog pages.",
+          "perfect_for": [
+            "Web Hosting Providers",
+            "Domain Sellers",
+            "Cloud Services",
+            "IT Companies"
+          ],
+          "tags": [
+            "Hosting",
+            "Technology"
+          ]
+        },
+        "law": {
+          "text": "A complete Divi website for law firms and attorneys. It explains your practice areas, introduces your lawyers and includes a blog for legal advice.",
+          "perfect_for": [
+            "Law Firms",
+            "Attorneys",
+            "Legal Advisors",
+            "Notaries"
+          ],
+          "tags": [
+            "Legal",
+            "Law Firm"
+          ]
+        },
+        "marketing-agency": {
+          "text": "A complete Divi website for digital marketing agencies. It presents your services and campaign work in a bold design that leads visitors to contact you.",
+          "perfect_for": [
+            "Digital Marketing Agencies",
+            "SEO Teams",
+            "Social Media Teams",
+            "Branding Studios"
+          ],
+          "tags": [
+            "Marketing",
+            "Agency"
+          ]
+        },
+        "medical": {
+          "text": "A complete Divi website for doctors, clinics and medical practices. It explains your services, introduces your doctors with profile pages and helps patients get in touch.",
+          "perfect_for": [
+            "Doctors",
+            "Clinics",
+            "Medical Practices",
+            "Health Centers"
+          ],
+          "tags": [
+            "Medical",
+            "Healthcare"
+          ]
+        },
+        "realio": {
+          "text": "A complete Divi website for real estate businesses. It showcases property details, introduces your agents and helps turn visitors into buyers.",
+          "perfect_for": [
+            "Real Estate Agencies",
+            "Property Agents",
+            "Brokers",
+            "Property Developers"
+          ],
+          "tags": [
+            "Real Estate",
+            "Property"
+          ]
+        },
+        "roofing": {
+          "text": "A complete Divi website for roofing companies. It covers your services, finished projects, pricing and a blog for maintenance tips.",
+          "perfect_for": [
+            "Roofing Companies",
+            "Roof Repair Services",
+            "Roof Installers",
+            "Contractors"
+          ],
+          "tags": [
+            "Roofing",
+            "Construction"
+          ]
+        },
+        "solar": {
+          "text": "A complete Divi website for solar and renewable energy companies. It introduces your company and shows your projects, gallery and blog.",
+          "perfect_for": [
+            "Solar Installers",
+            "Renewable Energy Companies",
+            "Solar Suppliers",
+            "Energy Consultants"
+          ],
+          "tags": [
+            "Solar",
+            "Energy"
+          ]
+        }
       }
     }
   ]

@@ -291,7 +291,388 @@
         "tour-place",
         "travel",
         "web-services"
-      ]
+      ],
+      "industries": {
+        "agency": "Agency",
+        "agency-2": "Agency",
+        "barber": "Barber",
+        "bio-1": "Bio",
+        "blackhat": "Gaming",
+        "child-educare": "Education",
+        "clean": "Handyman Services",
+        "coffee-shop": "Coffee Shop",
+        "construction": "Construction",
+        "corporate": "Corporate",
+        "crypto": "Crypto",
+        "digital-agency": "Agency",
+        "digital-marketing": "Digital Marketing",
+        "educare": "Education",
+        "finance": "Finance",
+        "fitness": "Fitness",
+        "gojob": "Career Services",
+        "holograph": "Architecture",
+        "hosting": "Hosting",
+        "law-firm": "Law Firm",
+        "marketing": "Marketing",
+        "nft": "Crypto",
+        "personal-portfolio": "Personal Portfolio",
+        "pet-adopt": "Pet",
+        "photography": "Photography",
+        "plumbo": "Handyman Services",
+        "portfolio-1": "Portfolio",
+        "product": "E-Commerce",
+        "product-2": "E-Commerce",
+        "real-estate": "Real Estate",
+        "single-product": "Single Product",
+        "techie": "Technology",
+        "tour-place": "Tourism",
+        "travel": "Tourism",
+        "web-services": "Agency"
+      },
+      "demo_urls": {
+        "agency": "https://diviessential.com/starter-templates/agency/",
+        "agency-2": "https://diviessential.com/agency/",
+        "barber": "https://diviessential.com/barber/",
+        "bio-1": "https://diviessential.com/bio/",
+        "blackhat": "https://diviessential.com/blackhat-layout-design/",
+        "child-educare": "https://diviessential.com/child-educare/",
+        "clean": "https://diviessential.com/starter-layouts/clean/",
+        "coffee-shop": "https://diviessential.com/coffee-shop/",
+        "construction": "https://diviessential.com/construction/",
+        "corporate": "https://diviessential.com/corporate/",
+        "crypto": "https://diviessential.com/crypto-layout-design/",
+        "digital-agency": "https://diviessential.com/digital-agency/",
+        "digital-marketing": "https://diviessential.com/digital-marketing-layout-design/",
+        "educare": "https://diviessential.com/starter-layouts/educare/",
+        "finance": "https://diviessential.com/finance/",
+        "fitness": "https://diviessential.com/fitness-layout-design/",
+        "gojob": "https://diviessential.com/gojob-layout-design/",
+        "holograph": "https://diviessential.com/holograph-layout-design/",
+        "hosting": "https://diviessential.com/hosting/",
+        "law-firm": "https://diviessential.com/law-firm/",
+        "marketing": "https://diviessential.com/marketing/",
+        "nft": "https://diviessential.com/nft-layout-design/",
+        "personal-portfolio": "https://diviessential.com/personal-portfolio/",
+        "pet-adopt": "https://diviessential.com/pet-adopt/",
+        "photography": "https://diviessential.com/photography/",
+        "plumbo": "https://diviessential.com/plumbo/",
+        "portfolio-1": "https://diviessential.com/starter-layouts/portfolio/",
+        "product": "https://diviessential.com/starter-layouts/product/",
+        "real-estate": "https://diviessential.com/real-estate/",
+        "single-product": "https://diviessential.com/single-product/",
+        "techie": "https://diviessential.com/techie-layout/",
+        "tour-place": "https://diviessential.com/tour-place-layout-design/",
+        "travel": "https://diviessential.com/starter-layouts/travel/",
+        "web-services": "https://diviessential.com/web-services/"
+      },
+      "about": {
+        "agency": {
+          "text": "A one-page Divi homepage for web and creative agencies. It introduces your team and services, then backs them up with case studies, recent projects and client reviews.",
+          "perfect_for": [
+            "Web Agencies",
+            "Creative Studios",
+            "Design Teams",
+            "Startups"
+          ]
+        },
+        "agency-2": {
+          "text": "A bold one-page Divi homepage for business and marketing agencies. It covers your services, process, team and latest projects, and closes with client stories and news.",
+          "perfect_for": [
+            "Creative Agencies",
+            "Marketing Agencies",
+            "Branding Studios",
+            "Business Consultants"
+          ]
+        },
+        "barber": {
+          "text": "A dark one-page Divi homepage for barber shops. It lists your services and prices, introduces your barbers and shows your best cuts in a gallery.",
+          "perfect_for": [
+            "Barber Shops",
+            "Men's Salons",
+            "Hair Stylists",
+            "Grooming Studios"
+          ]
+        },
+        "bio-1": {
+          "text": "A one-page Divi homepage for designers and freelancers. It presents who you are, what you do and your selected work, with a timeline for your education and experience.",
+          "perfect_for": [
+            "UI/UX Designers",
+            "Freelancers",
+            "Photographers",
+            "Creative Professionals"
+          ]
+        },
+        "blackhat": {
+          "text": "A neon one-page Divi homepage for gaming brands. It highlights popular games, introduces top players and ends with reviews and a newsletter sign-up.",
+          "perfect_for": [
+            "Game Studios",
+            "Gaming Communities",
+            "Esports Teams",
+            "Game Stores"
+          ]
+        },
+        "child-educare": {
+          "text": "A friendly one-page Divi homepage for children's education. It presents your programs and popular courses, introduces the teachers and shares parent reviews and blog posts.",
+          "perfect_for": [
+            "Preschools",
+            "Child Care Centers",
+            "Online Kids' Courses",
+            "Tutors"
+          ]
+        },
+        "clean": {
+          "text": "A one-page Divi homepage for cleaning companies. It explains your services and booking steps, and shows finished work, your team and client reviews.",
+          "perfect_for": [
+            "Cleaning Companies",
+            "House Cleaners",
+            "Office Cleaning Services",
+            "Maid Services"
+          ]
+        },
+        "coffee-shop": {
+          "text": "A warm one-page Divi homepage for coffee shops. It puts your menu and prices up front, tells the story of your café and promotes your events.",
+          "perfect_for": [
+            "Coffee Shops",
+            "Cafés",
+            "Coffee Roasters",
+            "Bakeries"
+          ]
+        },
+        "construction": {
+          "text": "A one-page Divi homepage for construction companies. It presents your services, key numbers and completed projects, with client testimonials and a quote request banner.",
+          "perfect_for": [
+            "Construction Companies",
+            "Building Contractors",
+            "Renovation Services",
+            "Architects"
+          ]
+        },
+        "corporate": {
+          "text": "A clean one-page Divi homepage for corporate and consulting businesses. It walks visitors through your services, working process, projects and team, and answers common questions in an FAQ.",
+          "perfect_for": [
+            "Consulting Firms",
+            "Corporate Businesses",
+            "IT Companies",
+            "B2B Services"
+          ]
+        },
+        "crypto": {
+          "text": "A one-page Divi homepage for crypto and blockchain projects. It includes market tables, a roadmap timeline, a how-it-works section and team profiles.",
+          "perfect_for": [
+            "Crypto Projects",
+            "Blockchain Startups",
+            "Trading Platforms",
+            "Token Launches"
+          ]
+        },
+        "digital-agency": {
+          "text": "A colorful one-page Divi homepage for digital agencies. It covers your services, project gallery, team and working process, along with client reviews and blog posts.",
+          "perfect_for": [
+            "Digital Agencies",
+            "Web Design Studios",
+            "App Developers",
+            "SEO Agencies"
+          ]
+        },
+        "digital-marketing": {
+          "text": "A playful one-page Divi homepage for digital marketing agencies. It explains your services and how you work, then adds client reviews, your team and a newsletter sign-up.",
+          "perfect_for": [
+            "Digital Marketing Agencies",
+            "Social Media Teams",
+            "SEO Consultants",
+            "Content Agencies"
+          ]
+        },
+        "educare": {
+          "text": "A one-page Divi homepage for online learning. It organizes your course categories and popular classes, shows how to enroll and adds a gallery and student reviews.",
+          "perfect_for": [
+            "Online Course Creators",
+            "Training Centers",
+            "Coaching Academies",
+            "E-Learning Startups"
+          ]
+        },
+        "finance": {
+          "text": "A one-page Divi homepage for personal finance products. It explains your features with dashboard visuals and includes pricing plans, an FAQ and client reviews.",
+          "perfect_for": [
+            "Finance Apps",
+            "Fintech Startups",
+            "Budgeting Tools",
+            "Financial Advisors"
+          ]
+        },
+        "fitness": {
+          "text": "A high-energy one-page Divi homepage for gyms and trainers. It presents your classes, membership prices and trainers, with a video section and member reviews.",
+          "perfect_for": [
+            "Gyms",
+            "Personal Trainers",
+            "Fitness Studios",
+            "Bodybuilding Clubs"
+          ]
+        },
+        "gojob": {
+          "text": "A one-page Divi homepage for job and recruitment websites. It shows job categories and open positions, builds trust with partner logos and shares user reviews.",
+          "perfect_for": [
+            "Recruitment Agencies",
+            "Job Boards",
+            "Career Services",
+            "Staffing Companies"
+          ]
+        },
+        "holograph": {
+          "text": "A one-page Divi homepage for architecture and design studios. It presents your services and latest projects in an editorial layout, with team profiles and client reviews.",
+          "perfect_for": [
+            "Architecture Studios",
+            "Interior Designers",
+            "Creative Studios",
+            "Product Designers"
+          ]
+        },
+        "hosting": {
+          "text": "A one-page Divi homepage for web hosting companies. It explains your hosting types and key features, compares pricing plans and closes with customer feedback.",
+          "perfect_for": [
+            "Web Hosting Providers",
+            "VPS & Cloud Services",
+            "Domain Sellers",
+            "IT Companies"
+          ]
+        },
+        "law-firm": {
+          "text": "A one-page Divi homepage for law firms. It covers your practice areas, process and attorneys, and shows the cases you have handled.",
+          "perfect_for": [
+            "Law Firms",
+            "Attorneys",
+            "Legal Consultants",
+            "Notaries"
+          ]
+        },
+        "marketing": {
+          "text": "A dark one-page Divi homepage for marketing agencies. It lists your services in numbered rows and shows recent work, a video, client feedback and blog posts.",
+          "perfect_for": [
+            "Marketing Agencies",
+            "SEO & PPC Teams",
+            "Branding Studios",
+            "Marketing Consultants"
+          ]
+        },
+        "nft": {
+          "text": "A one-page Divi homepage for NFT and digital art marketplaces. It features trending and new items, top sellers and a gallery of popular creators.",
+          "perfect_for": [
+            "NFT Marketplaces",
+            "Digital Artists",
+            "NFT Collections",
+            "Web3 Startups"
+          ]
+        },
+        "personal-portfolio": {
+          "text": "A one-page Divi homepage for marketing professionals. It presents your skills, services and best work, with testimonials and a contact form.",
+          "perfect_for": [
+            "Marketing Consultants",
+            "Freelancers",
+            "Brand Strategists",
+            "Social Media Managers"
+          ]
+        },
+        "pet-adopt": {
+          "text": "A cheerful one-page Divi homepage for pet adoption. It shows the pets looking for a home, a photo gallery and your team, with a map of your locations.",
+          "perfect_for": [
+            "Animal Shelters",
+            "Pet Adoption Centers",
+            "Rescue Groups",
+            "Pet Shops"
+          ]
+        },
+        "photography": {
+          "text": "An elegant one-page Divi homepage for photographers. It combines a filterable gallery of your work with your services, a video section, client reviews and an FAQ.",
+          "perfect_for": [
+            "Wedding Photographers",
+            "Portrait Photographers",
+            "Videographers",
+            "Photo Studios"
+          ]
+        },
+        "plumbo": {
+          "text": "A one-page Divi homepage for plumbing companies. It explains your services and working process, and shows recent projects, your team and customer reviews.",
+          "perfect_for": [
+            "Plumbers",
+            "Heating & Cooling Services",
+            "Drain & Sewer Services",
+            "Home Repair Companies"
+          ]
+        },
+        "portfolio-1": {
+          "text": "A one-page Divi homepage for creative professionals. It introduces you and your services, maps your experience on a timeline and shows your best work in a gallery.",
+          "perfect_for": [
+            "Designers",
+            "Freelancers",
+            "Web Developers",
+            "Illustrators"
+          ]
+        },
+        "product": {
+          "text": "A one-page Divi homepage for launching a product. It shows features, a photo gallery and product stories in a clean layout, using headphones as the example.",
+          "perfect_for": [
+            "Product Launches",
+            "Electronics Brands",
+            "Audio Brands",
+            "Online Stores"
+          ]
+        },
+        "real-estate": {
+          "text": "A one-page Divi homepage for real estate businesses. It shows property types, listings and popular cities, and explains your process with client reviews to back it up.",
+          "perfect_for": [
+            "Real Estate Agencies",
+            "Property Agents",
+            "Property Developers",
+            "Rental Companies"
+          ]
+        },
+        "single-product": {
+          "text": "A one-page Divi homepage for selling a single product. It explains the benefits and ingredients, shows customer reviews and ends with a discount sign-up, using skincare as the example.",
+          "perfect_for": [
+            "Skincare Brands",
+            "Beauty Products",
+            "Organic Products",
+            "Single-Product Stores"
+          ]
+        },
+        "techie": {
+          "text": "A one-page Divi homepage for IT and technology companies. It covers your services, team and office locations, and shows client reviews and a gallery of past work.",
+          "perfect_for": [
+            "IT Companies",
+            "Tech Startups",
+            "Software Teams",
+            "Tech Support Services"
+          ]
+        },
+        "tour-place": {
+          "text": "An illustrated one-page Divi homepage for travel companies. It presents what you offer and your popular destinations, with a world map and traveler reviews.",
+          "perfect_for": [
+            "Tour Operators",
+            "Travel Agencies",
+            "Adventure Guides",
+            "Outdoor Brands"
+          ]
+        },
+        "travel": {
+          "text": "A one-page Divi homepage for travel agencies. It shows popular destinations, the benefits of booking with you, a photo gallery and a map of your global services.",
+          "perfect_for": [
+            "Travel Agencies",
+            "Tour Companies",
+            "Resorts",
+            "Travel Bloggers"
+          ]
+        },
+        "web-services": {
+          "text": "A one-page Divi homepage for digital product and web design agencies. It covers your services, process and finest work, with key numbers and an FAQ.",
+          "perfect_for": [
+            "Web Design Agencies",
+            "Product Design Studios",
+            "Web Developers",
+            "Creative Agencies"
+          ]
+        }
+      }
     },
     {
       "slug": "prebuilt-websites",
@@ -6499,7 +6880,20 @@
         "demo_url": "https://diviessential.com/starter-templates/agency/",
         "thumbnail": "starter-templates/agency/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/agency/demo-1/thumbnail-small.webp",
-        "v": "6e0f1e3f"
+        "v": "6e0f1e3f",
+        "modules": [
+          "button",
+          "dual-button",
+          "flipbox3d",
+          "floating-elements",
+          "image-accordion",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider",
+          "text-stroke",
+          "ultimate-image-hover"
+        ]
       }
     ],
     "starter-templates__agency-2": [
@@ -6510,7 +6904,15 @@
         "demo_url": "https://diviessential.com/agency/",
         "thumbnail": "starter-templates/agency-2/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/agency-2/demo-1/thumbnail-small.webp",
-        "v": "741c0b3c"
+        "v": "741c0b3c",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "team-overlay-card",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__barber": [
@@ -6521,7 +6923,18 @@
         "demo_url": "https://diviessential.com/barber/",
         "thumbnail": "starter-templates/barber/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/barber/demo-1/thumbnail-small.webp",
-        "v": "6d32ac07"
+        "v": "6d32ac07",
+        "modules": [
+          "button",
+          "floating-elements",
+          "hotspot-parent",
+          "masonry-gallery",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading",
+          "price-list",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__bio-1": [
@@ -6532,7 +6945,17 @@
         "demo_url": "https://diviessential.com/bio/",
         "thumbnail": "starter-templates/bio-1/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/bio-1/demo-1/thumbnail-small.webp",
-        "v": "d6f13ebc"
+        "v": "d6f13ebc",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "next-timeline",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__blackhat": [
@@ -6543,7 +6966,16 @@
         "demo_url": "https://diviessential.com/blackhat-layout-design/",
         "thumbnail": "starter-templates/blackhat/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/blackhat/demo-1/thumbnail-small.webp",
-        "v": "1ff58eaf"
+        "v": "1ff58eaf",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "floating-elements",
+          "masonry-gallery",
+          "next-text-multi-heading",
+          "team-overlay-card",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__child-educare": [
@@ -6554,7 +6986,20 @@
         "demo_url": "https://diviessential.com/child-educare/",
         "thumbnail": "starter-templates/child-educare/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/child-educare/demo-1/thumbnail-small.webp",
-        "v": "483a0d3d"
+        "v": "483a0d3d",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "feature-list",
+          "floating-elements",
+          "minimal-image-hover",
+          "next-blurb",
+          "next-promo-box",
+          "next-text-multi-heading",
+          "post-carousel",
+          "team-social-reveal",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__clean": [
@@ -6565,7 +7010,24 @@
         "demo_url": "https://diviessential.com/starter-layouts/clean/",
         "thumbnail": "starter-templates/clean/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/clean/demo-1/thumbnail-small.webp",
-        "v": "2e73d0b7"
+        "v": "2e73d0b7",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "dual-button",
+          "flipbox3d",
+          "floating-elements",
+          "gallery-slider",
+          "image-hover-box",
+          "logo-carousel-parent",
+          "next-step-flow",
+          "next-team-overlay",
+          "next-text-animation",
+          "next-text-multi-heading",
+          "testimonial-slider",
+          "text-color-motion",
+          "text-hover-highlight"
+        ]
       }
     ],
     "starter-templates__coffee-shop": [
@@ -6576,7 +7038,20 @@
         "demo_url": "https://diviessential.com/coffee-shop/",
         "thumbnail": "starter-templates/coffee-shop/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/coffee-shop/demo-1/thumbnail-small.webp",
-        "v": "afd05018"
+        "v": "afd05018",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "feature-list",
+          "floating-elements",
+          "image-accordion",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-animation",
+          "next-text-multi-heading",
+          "price-list",
+          "text-stroke"
+        ]
       }
     ],
     "starter-templates__construction": [
@@ -6587,7 +7062,16 @@
         "demo_url": "https://diviessential.com/construction/",
         "thumbnail": "starter-templates/construction/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/construction/demo-1/thumbnail-small.webp",
-        "v": "56d46a8c"
+        "v": "56d46a8c",
+        "modules": [
+          "button",
+          "dual-button",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "text-highlight",
+          "ultimate-image-hover"
+        ]
       }
     ],
     "starter-templates__corporate": [
@@ -6598,7 +7082,17 @@
         "demo_url": "https://diviessential.com/corporate/",
         "thumbnail": "starter-templates/corporate/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/corporate/demo-1/thumbnail-small.webp",
-        "v": "5804c58f"
+        "v": "5804c58f",
+        "modules": [
+          "button",
+          "dual-button",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-step-flow",
+          "next-team-overlay",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__crypto": [
@@ -6609,7 +7103,19 @@
         "demo_url": "https://diviessential.com/crypto-layout-design/",
         "thumbnail": "starter-templates/crypto/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/crypto/demo-1/thumbnail-small.webp",
-        "v": "1ced2041"
+        "v": "1ced2041",
+        "modules": [
+          "button",
+          "floating-elements",
+          "hotspot-parent",
+          "next-blurb",
+          "next-step-flow",
+          "next-team-creative",
+          "next-text-multi-heading",
+          "next-timeline",
+          "price-list",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__digital-agency": [
@@ -6620,7 +7126,22 @@
         "demo_url": "https://diviessential.com/digital-agency/",
         "thumbnail": "starter-templates/digital-agency/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/digital-agency/demo-1/thumbnail-small.webp",
-        "v": "b502cca8"
+        "v": "b502cca8",
+        "modules": [
+          "button",
+          "dual-button",
+          "feature-list",
+          "floating-elements",
+          "logo-carousel-parent",
+          "masonry-gallery",
+          "next-blurb",
+          "next-step-flow",
+          "next-text-multi-heading",
+          "person",
+          "post-carousel",
+          "testimonial-slider",
+          "ultimate-image-hover"
+        ]
       }
     ],
     "starter-templates__digital-marketing": [
@@ -6631,7 +7152,19 @@
         "demo_url": "https://diviessential.com/digital-marketing-layout-design/",
         "thumbnail": "starter-templates/digital-marketing/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/digital-marketing/demo-1/thumbnail-small.webp",
-        "v": "3f002cac"
+        "v": "3f002cac",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-animation",
+          "next-text-multi-heading",
+          "team-overlay-card",
+          "testimonial-slider",
+          "text-stroke"
+        ]
       }
     ],
     "starter-templates__educare": [
@@ -6642,7 +7175,19 @@
         "demo_url": "https://diviessential.com/starter-layouts/educare/",
         "thumbnail": "starter-templates/educare/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/educare/demo-1/thumbnail-small.webp",
-        "v": "2c7c96f1"
+        "v": "2c7c96f1",
+        "modules": [
+          "button",
+          "dual-button",
+          "floating-elements",
+          "masonry-gallery",
+          "next-blurb",
+          "next-step-flow",
+          "next-text-animation",
+          "next-text-multi-heading",
+          "testimonial-slider",
+          "text-color-motion"
+        ]
       }
     ],
     "starter-templates__finance": [
@@ -6653,7 +7198,16 @@
         "demo_url": "https://diviessential.com/finance/",
         "thumbnail": "starter-templates/finance/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/finance/demo-1/thumbnail-small.webp",
-        "v": "9cee3f6e"
+        "v": "9cee3f6e",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "feature-list",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "starter-templates__fitness": [
@@ -6664,7 +7218,18 @@
         "demo_url": "https://diviessential.com/fitness-layout-design/",
         "thumbnail": "starter-templates/fitness/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/fitness/demo-1/thumbnail-small.webp",
-        "v": "82cecda0"
+        "v": "82cecda0",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "image-accordion",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__gojob": [
@@ -6675,7 +7240,16 @@
         "demo_url": "https://diviessential.com/gojob-layout-design/",
         "thumbnail": "starter-templates/gojob/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/gojob/demo-1/thumbnail-small.webp",
-        "v": "4beea42c"
+        "v": "4beea42c",
+        "modules": [
+          "button",
+          "floating-elements",
+          "hotspot-parent",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__holograph": [
@@ -6686,7 +7260,16 @@
         "demo_url": "https://diviessential.com/holograph-layout-design/",
         "thumbnail": "starter-templates/holograph/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/holograph/demo-1/thumbnail-small.webp",
-        "v": "5b5a8f5d"
+        "v": "5b5a8f5d",
+        "modules": [
+          "button",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "person",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__hosting": [
@@ -6697,7 +7280,15 @@
         "demo_url": "https://diviessential.com/hosting/",
         "thumbnail": "starter-templates/hosting/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/hosting/demo-1/thumbnail-small.webp",
-        "v": "a2e5400a"
+        "v": "a2e5400a",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "dual-button",
+          "feature-list",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "starter-templates__law-firm": [
@@ -6708,7 +7299,16 @@
         "demo_url": "https://diviessential.com/law-firm/",
         "thumbnail": "starter-templates/law-firm/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/law-firm/demo-1/thumbnail-small.webp",
-        "v": "3b83af46"
+        "v": "3b83af46",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "feature-list",
+          "next-blurb",
+          "next-text-multi-heading",
+          "next-timeline",
+          "team-overlay-card"
+        ]
       }
     ],
     "starter-templates__marketing": [
@@ -6719,7 +7319,14 @@
         "demo_url": "https://diviessential.com/marketing/",
         "thumbnail": "starter-templates/marketing/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/marketing/demo-1/thumbnail-small.webp",
-        "v": "5d787a31"
+        "v": "5d787a31",
+        "modules": [
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "post-carousel",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__nft": [
@@ -6730,7 +7337,17 @@
         "demo_url": "https://diviessential.com/nft-layout-design/",
         "thumbnail": "starter-templates/nft/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/nft/demo-1/thumbnail-small.webp",
-        "v": "15727217"
+        "v": "15727217",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "floating-elements",
+          "logo-carousel-parent",
+          "masonry-gallery",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__personal-portfolio": [
@@ -6741,7 +7358,16 @@
         "demo_url": "https://diviessential.com/personal-portfolio/",
         "thumbnail": "starter-templates/personal-portfolio/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/personal-portfolio/demo-1/thumbnail-small.webp",
-        "v": "308d5bd9"
+        "v": "308d5bd9",
+        "modules": [
+          "button",
+          "dual-button",
+          "feature-list",
+          "hotspot-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__pet-adopt": [
@@ -6752,7 +7378,20 @@
         "demo_url": "https://diviessential.com/pet-adopt/",
         "thumbnail": "starter-templates/pet-adopt/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/pet-adopt/demo-1/thumbnail-small.webp",
-        "v": "27a563aa"
+        "v": "27a563aa",
+        "modules": [
+          "button",
+          "flipbox3d",
+          "floating-elements",
+          "hotspot-parent",
+          "logo-carousel-parent",
+          "masonry-gallery",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-animation",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__photography": [
@@ -6763,7 +7402,15 @@
         "demo_url": "https://diviessential.com/photography/",
         "thumbnail": "starter-templates/photography/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/photography/demo-1/thumbnail-small.webp",
-        "v": "fb435841"
+        "v": "fb435841",
+        "modules": [
+          "button",
+          "floating-elements",
+          "masonry-gallery",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__plumbo": [
@@ -6774,7 +7421,20 @@
         "demo_url": "https://diviessential.com/plumbo/",
         "thumbnail": "starter-templates/plumbo/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/plumbo/demo-1/thumbnail-small.webp",
-        "v": "7c0e1e68"
+        "v": "7c0e1e68",
+        "modules": [
+          "button",
+          "feature-list",
+          "flipbox3d",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-step-flow",
+          "next-text-multi-heading",
+          "person",
+          "post-carousel",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__portfolio-1": [
@@ -6785,7 +7445,19 @@
         "demo_url": "https://diviessential.com/starter-layouts/portfolio/",
         "thumbnail": "starter-templates/portfolio-1/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/portfolio-1/demo-1/thumbnail-small.webp",
-        "v": "b29959de"
+        "v": "b29959de",
+        "modules": [
+          "dual-button",
+          "flipbox3d",
+          "floating-elements",
+          "logo-carousel-parent",
+          "masonry-gallery",
+          "next-text-animation",
+          "next-text-multi-heading",
+          "next-timeline",
+          "testimonial-slider",
+          "text-stroke"
+        ]
       }
     ],
     "starter-templates__product": [
@@ -6796,7 +7468,17 @@
         "demo_url": "https://diviessential.com/starter-layouts/product/",
         "thumbnail": "starter-templates/product/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/product/demo-1/thumbnail-small.webp",
-        "v": "da810334"
+        "v": "da810334",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "gallery-slider",
+          "hotspot-parent",
+          "image-magnifier",
+          "next-blurb",
+          "next-text-multi-heading",
+          "text-stroke"
+        ]
       }
     ],
     "starter-templates__product-2": [
@@ -6804,10 +7486,20 @@
         "demo": "demo-1",
         "title": "Product 2",
         "industry": "E-Commerce",
-        "demo_url": "",
         "thumbnail": "starter-templates/product-2/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/product-2/demo-1/thumbnail-small.webp",
-        "v": "9b5f428a"
+        "v": "9b5f428a",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-step-flow",
+          "next-text-multi-heading",
+          "team-overlay-card",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__real-estate": [
@@ -6818,7 +7510,20 @@
         "demo_url": "https://diviessential.com/real-estate/",
         "thumbnail": "starter-templates/real-estate/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/real-estate/demo-1/thumbnail-small.webp",
-        "v": "e1f8fb33"
+        "v": "e1f8fb33",
+        "modules": [
+          "button",
+          "divi-nxt-flipbox",
+          "dual-button",
+          "feature-list",
+          "floating-elements",
+          "image-accordion",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-step-flow",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__single-product": [
@@ -6829,7 +7534,14 @@
         "demo_url": "https://diviessential.com/single-product/",
         "thumbnail": "starter-templates/single-product/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/single-product/demo-1/thumbnail-small.webp",
-        "v": "c40ef514"
+        "v": "c40ef514",
+        "modules": [
+          "button",
+          "floating-elements",
+          "image-reveal",
+          "next-blurb",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "starter-templates__techie": [
@@ -6840,7 +7552,20 @@
         "demo_url": "https://diviessential.com/techie-layout/",
         "thumbnail": "starter-templates/techie/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/techie/demo-1/thumbnail-small.webp",
-        "v": "d88320d5"
+        "v": "d88320d5",
+        "modules": [
+          "button",
+          "divi-nxt-flipbox",
+          "image-accordion",
+          "masonry-gallery",
+          "next-blurb",
+          "next-team-overlay",
+          "next-text-multi-heading",
+          "post-carousel",
+          "testimonial-slider",
+          "text-hover-highlight",
+          "ultimate-image-hover"
+        ]
       }
     ],
     "starter-templates__tour-place": [
@@ -6851,7 +7576,17 @@
         "demo_url": "https://diviessential.com/tour-place-layout-design/",
         "thumbnail": "starter-templates/tour-place/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/tour-place/demo-1/thumbnail-small.webp",
-        "v": "e9932498"
+        "v": "e9932498",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "floating-elements",
+          "hotspot-parent",
+          "logo-carousel-parent",
+          "next-blurb",
+          "next-text-multi-heading",
+          "testimonial-slider"
+        ]
       }
     ],
     "starter-templates__travel": [
@@ -6862,7 +7597,21 @@
         "demo_url": "https://diviessential.com/starter-layouts/travel/",
         "thumbnail": "starter-templates/travel/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/travel/demo-1/thumbnail-small.webp",
-        "v": "3979db1c"
+        "v": "3979db1c",
+        "modules": [
+          "button",
+          "carousel-parent",
+          "flipbox3d",
+          "hotspot-parent",
+          "image-accordion",
+          "masonry-gallery",
+          "next-text-animation",
+          "next-text-multi-heading",
+          "next-timeline",
+          "testimonial-slider",
+          "text-color-motion",
+          "text-stroke"
+        ]
       }
     ],
     "starter-templates__web-services": [
@@ -6873,7 +7622,15 @@
         "demo_url": "https://diviessential.com/web-services/",
         "thumbnail": "starter-templates/web-services/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/web-services/demo-1/thumbnail-small.webp",
-        "v": "7ccc6c7f"
+        "v": "7ccc6c7f",
+        "modules": [
+          "button",
+          "feature-list",
+          "floating-elements",
+          "next-blurb",
+          "next-step-flow",
+          "next-text-multi-heading"
+        ]
       }
     ],
     "prebuilt-websites__agency": [
