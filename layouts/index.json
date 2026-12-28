@@ -680,18 +680,24 @@
       "modules": [
         "agency",
         "ai",
+        "auralume",
         "consult",
+        "driftvale",
         "fitness",
         "garage",
         "garden",
         "handyman",
         "hosting",
+        "kinly",
         "law",
+        "maisonvale",
         "marketing-agency",
         "medical",
+        "quillora",
         "realio",
         "roofing",
-        "solar"
+        "solar",
+        "solenne"
       ],
       "industries": {
         "agency": "Agency",
@@ -707,13 +713,24 @@
         "medical": "Medical",
         "realio": "Real Estate",
         "roofing": "Construction",
-        "solar": "Solar"
+        "solar": "Solar",
+        "solenne": "Yoga",
+        "auralume": "Barbershop",
+        "driftvale": "Travel",
+        "kinly": "SaaS",
+        "maisonvale": "Real Estate",
+        "quillora": "Education"
       },
       "page_types": {
         "Home": "Home",
         "About": "About",
         "About Us": "About",
         "Services": "Services",
+        "Classes": "Classes",
+        "Courses": "Courses",
+        "Destinations": "Destinations",
+        "Features": "Features",
+        "Overview": "Overview",
         "Our Services": "Services",
         "Service": "Services",
         "Service Details": "Service Details",
@@ -728,18 +745,26 @@
         "Doctors": "Team",
         "Trainer": "Team",
         "Agent": "Team",
+        "Agents": "Team",
+        "Teams": "Team",
         "Profile": "Team Details",
         "Trainer Details": "Team Details",
         "Agent Details": "Team Details",
         "Pricing": "Pricing",
         "Our Pricing": "Pricing",
+        "Schedule": "Schedule",
+        "Reviews": "Reviews",
+        "Results": "Results",
+        "FAQ": "FAQ",
         "Blog": "Blog",
         "Our Blogs": "Blog",
+        "Blogs": "Blog",
         "Blog Details": "Blog Details",
         "Contact": "Contact",
         "Contact Us": "Contact",
         "Property Details": "Property Details",
-        "Property Listing": "Property Listing"
+        "Property Listing": "Property Listing",
+        "Properties": "Property Listing"
       },
       "labels": {
         "ai": "AI",
@@ -858,7 +883,48 @@
         "solar/demo-4": "https://theme-solar.diviessential.com/solar-project/",
         "solar/demo-5": "https://theme-solar.diviessential.com/solar-gallery/",
         "solar/demo-6": "https://theme-solar.diviessential.com/solar-blog/",
-        "solar/demo-7": "https://theme-solar.diviessential.com/solar-contact/"
+        "solar/demo-7": "https://theme-solar.diviessential.com/solar-contact/",
+        "solenne": "https://theme-solenne.diviessential.com/",
+        "solenne/demo-1": "https://theme-solenne.diviessential.com/",
+        "solenne/demo-2": "https://theme-solenne.diviessential.com/about/",
+        "solenne/demo-3": "https://theme-solenne.diviessential.com/classes/",
+        "solenne/demo-4": "https://theme-solenne.diviessential.com/schedule/",
+        "solenne/demo-5": "https://theme-solenne.diviessential.com/pricing/",
+        "solenne/demo-6": "https://theme-solenne.diviessential.com/reviews/",
+        "solenne/demo-7": "https://theme-solenne.diviessential.com/contact/",
+        "auralume": "https://theme-auralume.diviessential.com/auralume-home/",
+        "auralume/demo-1": "https://theme-auralume.diviessential.com/auralume-home/",
+        "auralume/demo-2": "https://theme-auralume.diviessential.com/auralume-about/",
+        "auralume/demo-3": "https://theme-auralume.diviessential.com/auralume-services/",
+        "auralume/demo-4": "https://theme-auralume.diviessential.com/auralume-gallery/",
+        "auralume/demo-5": "https://theme-auralume.diviessential.com/auralume-team/",
+        "auralume/demo-6": "https://theme-auralume.diviessential.com/auralume-faq/",
+        "auralume/demo-7": "https://theme-auralume.diviessential.com/auralume-contact/",
+        "driftvale": "https://theme-driftvale.diviessential.com/driftvale-home/",
+        "driftvale/demo-1": "https://theme-driftvale.diviessential.com/driftvale-home/",
+        "driftvale/demo-2": "https://theme-driftvale.diviessential.com/driftvale-about/",
+        "driftvale/demo-3": "https://theme-driftvale.diviessential.com/driftvale-destinations/",
+        "driftvale/demo-4": "https://theme-driftvale.diviessential.com/driftvale-blog/",
+        "driftvale/demo-5": "https://theme-driftvale.diviessential.com/driftvale-contact/",
+        "kinly": "https://theme-kinly.diviessential.com/kinly-team-connection-landing-page/",
+        "kinly/demo-1": "https://theme-kinly.diviessential.com/kinly-team-connection-landing-page/",
+        "kinly/demo-2": "https://theme-kinly.diviessential.com/overview/",
+        "kinly/demo-3": "https://theme-kinly.diviessential.com/features/",
+        "kinly/demo-4": "https://theme-kinly.diviessential.com/results/",
+        "maisonvale": "https://theme-maisonvale.diviessential.com/maisonvale-home/",
+        "maisonvale/demo-1": "https://theme-maisonvale.diviessential.com/maisonvale-home/",
+        "maisonvale/demo-2": "https://theme-maisonvale.diviessential.com/maisonvale-about/",
+        "maisonvale/demo-3": "https://theme-maisonvale.diviessential.com/maisonvale-services/",
+        "maisonvale/demo-4": "https://theme-maisonvale.diviessential.com/maisonvale-properties/",
+        "maisonvale/demo-5": "https://theme-maisonvale.diviessential.com/maisonvale-agents/",
+        "maisonvale/demo-6": "https://theme-maisonvale.diviessential.com/maisonvale-contact/",
+        "quillora": "https://theme-quillora.diviessential.com/quillora-home/",
+        "quillora/demo-1": "https://theme-quillora.diviessential.com/quillora-home/",
+        "quillora/demo-2": "https://theme-quillora.diviessential.com/quillora-about/",
+        "quillora/demo-3": "https://theme-quillora.diviessential.com/quillora-courses/",
+        "quillora/demo-4": "https://theme-quillora.diviessential.com/quillora-teams/",
+        "quillora/demo-5": "https://theme-quillora.diviessential.com/quillora-blogs/",
+        "quillora/demo-6": "https://theme-quillora.diviessential.com/quillora-contact/"
       },
       "details_urls": {
         "agency": "https://diviessential.com/agency-full-website-single-details-page/",
@@ -1075,6 +1141,85 @@
           "tags": [
             "Solar",
             "Energy"
+          ]
+        },
+        "solenne": {
+          "text": "A complete Divi website for yoga studios and teachers. It presents your classes, weekly schedule and pricing, shares student reviews and makes it easy to get in touch.",
+          "perfect_for": [
+            "Yoga Studios",
+            "Yoga Teachers",
+            "Pilates Studios",
+            "Meditation Coaches",
+            "Wellness Centers"
+          ],
+          "tags": [
+            "Yoga",
+            "Wellness"
+          ]
+        },
+        "auralume": {
+          "text": "A complete Divi website for barbershops and grooming studios. It presents your services, introduces your barbers, shows your work in a gallery and answers common booking questions.",
+          "perfect_for": [
+            "Barbershops",
+            "Grooming Studios",
+            "Hair Salons",
+            "Hair Stylists"
+          ],
+          "tags": [
+            "Barbershop",
+            "Grooming"
+          ]
+        },
+        "driftvale": {
+          "text": "A complete Divi website for travel agencies and tour operators. It showcases your destinations and trips, introduces your company and includes a blog for travel advice.",
+          "perfect_for": [
+            "Travel Agencies",
+            "Tour Operators",
+            "Trip Planners",
+            "Travel Guides"
+          ],
+          "tags": [
+            "Travel",
+            "Tourism"
+          ]
+        },
+        "kinly": {
+          "text": "A complete Divi website for SaaS products and software platforms. It introduces your product, explains its features and shows customer results that build trust.",
+          "perfect_for": [
+            "SaaS Companies",
+            "Software Startups",
+            "HR Platforms",
+            "App Makers"
+          ],
+          "tags": [
+            "SaaS",
+            "Software"
+          ]
+        },
+        "maisonvale": {
+          "text": "A complete Divi website for real estate agencies and property advisors. It showcases your properties and services, introduces your agents and helps buyers and renters contact you.",
+          "perfect_for": [
+            "Real Estate Agencies",
+            "Property Advisors",
+            "Letting Agents",
+            "Property Developers"
+          ],
+          "tags": [
+            "Real Estate",
+            "Property"
+          ]
+        },
+        "quillora": {
+          "text": "A complete Divi website for online course providers and learning platforms. It presents your courses, introduces your mentors and includes a blog for learning advice.",
+          "perfect_for": [
+            "Online Course Providers",
+            "E-Learning Platforms",
+            "Coaches & Mentors",
+            "Training Centers"
+          ],
+          "tags": [
+            "Education",
+            "Online Courses"
           ]
         }
       }
@@ -7799,6 +7944,100 @@
         ]
       }
     ],
+    "prebuilt-websites__auralume": [
+      {
+        "demo": "demo-1",
+        "title": "Home",
+        "thumbnail": "prebuilt-websites/auralume/demo-1/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/auralume/demo-1/thumbnail-small.webp",
+        "v": "b9f3bc2c",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "logo-carousel-parent",
+          "next-text-multi-heading",
+          "text-marquee"
+        ]
+      },
+      {
+        "demo": "demo-2",
+        "title": "About",
+        "thumbnail": "prebuilt-websites/auralume/demo-2/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/auralume/demo-2/thumbnail-small.webp",
+        "v": "64e8c16f",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "marquee",
+          "next-text-multi-heading",
+          "text-stroke"
+        ]
+      },
+      {
+        "demo": "demo-3",
+        "title": "Services",
+        "thumbnail": "prebuilt-websites/auralume/demo-3/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/auralume/demo-3/thumbnail-small.webp",
+        "v": "0dd5d5c1",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-4",
+        "title": "Gallery",
+        "thumbnail": "prebuilt-websites/auralume/demo-4/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/auralume/demo-4/thumbnail-small.webp",
+        "v": "74fb055b",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-5",
+        "title": "Team",
+        "thumbnail": "prebuilt-websites/auralume/demo-5/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/auralume/demo-5/thumbnail-small.webp",
+        "v": "e3042e8b",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-6",
+        "title": "FAQ",
+        "thumbnail": "prebuilt-websites/auralume/demo-6/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/auralume/demo-6/thumbnail-small.webp",
+        "v": "465b1010",
+        "modules": [
+          "advance-counter",
+          "next-faq",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-7",
+        "title": "Contact",
+        "thumbnail": "prebuilt-websites/auralume/demo-7/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/auralume/demo-7/thumbnail-small.webp",
+        "v": "03a79c3f",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "next-text-multi-heading"
+        ]
+      }
+    ],
     "prebuilt-websites__consult": [
       {
         "demo": "demo-1",
@@ -7912,6 +8151,72 @@
         "v": "c9e8de6d",
         "modules": [
           "advanced-icon"
+        ]
+      }
+    ],
+    "prebuilt-websites__driftvale": [
+      {
+        "demo": "demo-1",
+        "title": "Home",
+        "thumbnail": "prebuilt-websites/driftvale/demo-1/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/driftvale/demo-1/thumbnail-small.webp",
+        "v": "5c258fcc",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "carousel-parent",
+          "marquee",
+          "next-faq",
+          "next-text-multi-heading",
+          "svg-animator",
+          "text-scroll"
+        ]
+      },
+      {
+        "demo": "demo-2",
+        "title": "About",
+        "thumbnail": "prebuilt-websites/driftvale/demo-2/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/driftvale/demo-2/thumbnail-small.webp",
+        "v": "c7ff5bc8",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "marquee",
+          "next-faq",
+          "next-text-multi-heading",
+          "svg-animator",
+          "text-scroll"
+        ]
+      },
+      {
+        "demo": "demo-3",
+        "title": "Destinations",
+        "thumbnail": "prebuilt-websites/driftvale/demo-3/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/driftvale/demo-3/thumbnail-small.webp",
+        "v": "dd278369",
+        "modules": [
+          "advanced-icon",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-4",
+        "title": "Blog",
+        "thumbnail": "prebuilt-websites/driftvale/demo-4/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/driftvale/demo-4/thumbnail-small.webp",
+        "v": "62071417",
+        "modules": [
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-5",
+        "title": "Contact",
+        "thumbnail": "prebuilt-websites/driftvale/demo-5/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/driftvale/demo-5/thumbnail-small.webp",
+        "v": "a7644cb8",
+        "modules": [
+          "next-text-multi-heading"
         ]
       }
     ],
@@ -8400,6 +8705,59 @@
         "modules": []
       }
     ],
+    "prebuilt-websites__kinly": [
+      {
+        "demo": "demo-1",
+        "title": "Home",
+        "thumbnail": "prebuilt-websites/kinly/demo-1/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/kinly/demo-1/thumbnail-small.webp",
+        "v": "19f6b3d4",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "divider",
+          "marquee",
+          "next-faq",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-2",
+        "title": "Overview",
+        "thumbnail": "prebuilt-websites/kinly/demo-2/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/kinly/demo-2/thumbnail-small.webp",
+        "v": "50120c71",
+        "modules": [
+          "button",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-3",
+        "title": "Features",
+        "thumbnail": "prebuilt-websites/kinly/demo-3/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/kinly/demo-3/thumbnail-small.webp",
+        "v": "56335472",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-4",
+        "title": "Results",
+        "thumbnail": "prebuilt-websites/kinly/demo-4/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/kinly/demo-4/thumbnail-small.webp",
+        "v": "a4134dc7",
+        "modules": [
+          "button",
+          "next-text-multi-heading"
+        ]
+      }
+    ],
     "prebuilt-websites__law": [
       {
         "demo": "demo-1",
@@ -8482,6 +8840,90 @@
         "modules": [
           "floating-elements",
           "next-blurb",
+          "next-text-multi-heading"
+        ]
+      }
+    ],
+    "prebuilt-websites__maisonvale": [
+      {
+        "demo": "demo-1",
+        "title": "Home",
+        "thumbnail": "prebuilt-websites/maisonvale/demo-1/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/maisonvale/demo-1/thumbnail-small.webp",
+        "v": "3165a747",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "image-accordion",
+          "marquee",
+          "next-faq",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-2",
+        "title": "About",
+        "thumbnail": "prebuilt-websites/maisonvale/demo-2/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/maisonvale/demo-2/thumbnail-small.webp",
+        "v": "674439a1",
+        "modules": [
+          "advance-counter",
+          "button",
+          "next-faq",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-3",
+        "title": "Services",
+        "thumbnail": "prebuilt-websites/maisonvale/demo-3/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/maisonvale/demo-3/thumbnail-small.webp",
+        "v": "68113642",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "image-accordion",
+          "next-faq",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-4",
+        "title": "Properties",
+        "thumbnail": "prebuilt-websites/maisonvale/demo-4/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/maisonvale/demo-4/thumbnail-small.webp",
+        "v": "282a6767",
+        "modules": [
+          "advanced-icon",
+          "button",
+          "next-faq",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-5",
+        "title": "Agents",
+        "thumbnail": "prebuilt-websites/maisonvale/demo-5/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/maisonvale/demo-5/thumbnail-small.webp",
+        "v": "70fa9d84",
+        "modules": [
+          "button",
+          "next-faq",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-6",
+        "title": "Contact",
+        "thumbnail": "prebuilt-websites/maisonvale/demo-6/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/maisonvale/demo-6/thumbnail-small.webp",
+        "v": "9f3fc57c",
+        "modules": [
+          "advance-counter",
+          "contact-7",
+          "next-faq",
           "next-text-multi-heading"
         ]
       }
@@ -8643,6 +9085,84 @@
           "button",
           "floating-elements",
           "next-blurb",
+          "next-text-multi-heading"
+        ]
+      }
+    ],
+    "prebuilt-websites__quillora": [
+      {
+        "demo": "demo-1",
+        "title": "Home",
+        "thumbnail": "prebuilt-websites/quillora/demo-1/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/quillora/demo-1/thumbnail-small.webp",
+        "v": "754bfb1f",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "marquee",
+          "next-text-multi-heading",
+          "next-video",
+          "testimonial-slider",
+          "text-highlight"
+        ]
+      },
+      {
+        "demo": "demo-2",
+        "title": "About",
+        "thumbnail": "prebuilt-websites/quillora/demo-2/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/quillora/demo-2/thumbnail-small.webp",
+        "v": "6ca29282",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "marquee",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-3",
+        "title": "Courses",
+        "thumbnail": "prebuilt-websites/quillora/demo-3/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/quillora/demo-3/thumbnail-small.webp",
+        "v": "3acf60f6",
+        "modules": [
+          "advanced-icon",
+          "button",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-4",
+        "title": "Teams",
+        "thumbnail": "prebuilt-websites/quillora/demo-4/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/quillora/demo-4/thumbnail-small.webp",
+        "v": "73cce5d4",
+        "modules": [
+          "button",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-5",
+        "title": "Blogs",
+        "thumbnail": "prebuilt-websites/quillora/demo-5/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/quillora/demo-5/thumbnail-small.webp",
+        "v": "6fe8a1c2",
+        "modules": [
+          "button",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-6",
+        "title": "Contact",
+        "thumbnail": "prebuilt-websites/quillora/demo-6/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/quillora/demo-6/thumbnail-small.webp",
+        "v": "b6b698a5",
+        "modules": [
+          "advanced-icon",
+          "contact-7",
           "next-text-multi-heading"
         ]
       }
@@ -8922,6 +9442,100 @@
         "modules": [
           "floating-elements",
           "next-blurb",
+          "next-text-multi-heading"
+        ]
+      }
+    ],
+    "prebuilt-websites__solenne": [
+      {
+        "demo": "demo-1",
+        "title": "Home",
+        "thumbnail": "prebuilt-websites/solenne/demo-1/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/solenne/demo-1/thumbnail-small.webp",
+        "v": "15298a7b",
+        "modules": [
+          "advanced-icon",
+          "button",
+          "carousel-parent",
+          "feature-list",
+          "marquee",
+          "next-text-multi-heading",
+          "next-video",
+          "text-scroll",
+          "ultimate-image-hover"
+        ]
+      },
+      {
+        "demo": "demo-2",
+        "title": "About",
+        "thumbnail": "prebuilt-websites/solenne/demo-2/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/solenne/demo-2/thumbnail-small.webp",
+        "v": "06fbc2e9",
+        "modules": [
+          "advanced-icon",
+          "button",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-3",
+        "title": "Classes",
+        "thumbnail": "prebuilt-websites/solenne/demo-3/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/solenne/demo-3/thumbnail-small.webp",
+        "v": "96ff2d9e",
+        "modules": [
+          "button",
+          "next-faq",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-4",
+        "title": "Schedule",
+        "thumbnail": "prebuilt-websites/solenne/demo-4/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/solenne/demo-4/thumbnail-small.webp",
+        "v": "5059ffa1",
+        "modules": [
+          "button",
+          "feature-list",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-5",
+        "title": "Pricing",
+        "thumbnail": "prebuilt-websites/solenne/demo-5/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/solenne/demo-5/thumbnail-small.webp",
+        "v": "3769b376",
+        "modules": [
+          "button",
+          "feature-list",
+          "next-faq",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-6",
+        "title": "Reviews",
+        "thumbnail": "prebuilt-websites/solenne/demo-6/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/solenne/demo-6/thumbnail-small.webp",
+        "v": "61565ee8",
+        "modules": [
+          "advance-counter",
+          "advanced-icon",
+          "button",
+          "next-text-multi-heading"
+        ]
+      },
+      {
+        "demo": "demo-7",
+        "title": "Contact",
+        "thumbnail": "prebuilt-websites/solenne/demo-7/thumbnail.webp",
+        "thumbnail_small": "prebuilt-websites/solenne/demo-7/thumbnail-small.webp",
+        "v": "e04841b8",
+        "modules": [
+          "advanced-icon",
+          "button",
           "next-text-multi-heading"
         ]
       }

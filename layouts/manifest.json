@@ -679,18 +679,24 @@
       "modules": [
         "agency",
         "ai",
+        "auralume",
         "consult",
+        "driftvale",
         "fitness",
         "garage",
         "garden",
         "handyman",
         "hosting",
+        "kinly",
         "law",
+        "maisonvale",
         "marketing-agency",
         "medical",
+        "quillora",
         "realio",
         "roofing",
-        "solar"
+        "solar",
+        "solenne"
       ],
       "industries": {
         "agency": "Agency",
@@ -706,13 +712,24 @@
         "medical": "Medical",
         "realio": "Real Estate",
         "roofing": "Construction",
-        "solar": "Solar"
+        "solar": "Solar",
+        "solenne": "Yoga",
+        "auralume": "Barbershop",
+        "driftvale": "Travel",
+        "kinly": "SaaS",
+        "maisonvale": "Real Estate",
+        "quillora": "Education"
       },
       "page_types": {
         "Home": "Home",
         "About": "About",
         "About Us": "About",
         "Services": "Services",
+        "Classes": "Classes",
+        "Courses": "Courses",
+        "Destinations": "Destinations",
+        "Features": "Features",
+        "Overview": "Overview",
         "Our Services": "Services",
         "Service": "Services",
         "Service Details": "Service Details",
@@ -727,18 +744,26 @@
         "Doctors": "Team",
         "Trainer": "Team",
         "Agent": "Team",
+        "Agents": "Team",
+        "Teams": "Team",
         "Profile": "Team Details",
         "Trainer Details": "Team Details",
         "Agent Details": "Team Details",
         "Pricing": "Pricing",
         "Our Pricing": "Pricing",
+        "Schedule": "Schedule",
+        "Reviews": "Reviews",
+        "Results": "Results",
+        "FAQ": "FAQ",
         "Blog": "Blog",
         "Our Blogs": "Blog",
+        "Blogs": "Blog",
         "Blog Details": "Blog Details",
         "Contact": "Contact",
         "Contact Us": "Contact",
         "Property Details": "Property Details",
-        "Property Listing": "Property Listing"
+        "Property Listing": "Property Listing",
+        "Properties": "Property Listing"
       },
       "labels": {
         "ai": "AI",
@@ -857,7 +882,48 @@
         "solar/demo-4": "https://theme-solar.diviessential.com/solar-project/",
         "solar/demo-5": "https://theme-solar.diviessential.com/solar-gallery/",
         "solar/demo-6": "https://theme-solar.diviessential.com/solar-blog/",
-        "solar/demo-7": "https://theme-solar.diviessential.com/solar-contact/"
+        "solar/demo-7": "https://theme-solar.diviessential.com/solar-contact/",
+        "solenne": "https://theme-solenne.diviessential.com/",
+        "solenne/demo-1": "https://theme-solenne.diviessential.com/",
+        "solenne/demo-2": "https://theme-solenne.diviessential.com/about/",
+        "solenne/demo-3": "https://theme-solenne.diviessential.com/classes/",
+        "solenne/demo-4": "https://theme-solenne.diviessential.com/schedule/",
+        "solenne/demo-5": "https://theme-solenne.diviessential.com/pricing/",
+        "solenne/demo-6": "https://theme-solenne.diviessential.com/reviews/",
+        "solenne/demo-7": "https://theme-solenne.diviessential.com/contact/",
+        "auralume": "https://theme-auralume.diviessential.com/auralume-home/",
+        "auralume/demo-1": "https://theme-auralume.diviessential.com/auralume-home/",
+        "auralume/demo-2": "https://theme-auralume.diviessential.com/auralume-about/",
+        "auralume/demo-3": "https://theme-auralume.diviessential.com/auralume-services/",
+        "auralume/demo-4": "https://theme-auralume.diviessential.com/auralume-gallery/",
+        "auralume/demo-5": "https://theme-auralume.diviessential.com/auralume-team/",
+        "auralume/demo-6": "https://theme-auralume.diviessential.com/auralume-faq/",
+        "auralume/demo-7": "https://theme-auralume.diviessential.com/auralume-contact/",
+        "driftvale": "https://theme-driftvale.diviessential.com/driftvale-home/",
+        "driftvale/demo-1": "https://theme-driftvale.diviessential.com/driftvale-home/",
+        "driftvale/demo-2": "https://theme-driftvale.diviessential.com/driftvale-about/",
+        "driftvale/demo-3": "https://theme-driftvale.diviessential.com/driftvale-destinations/",
+        "driftvale/demo-4": "https://theme-driftvale.diviessential.com/driftvale-blog/",
+        "driftvale/demo-5": "https://theme-driftvale.diviessential.com/driftvale-contact/",
+        "kinly": "https://theme-kinly.diviessential.com/kinly-team-connection-landing-page/",
+        "kinly/demo-1": "https://theme-kinly.diviessential.com/kinly-team-connection-landing-page/",
+        "kinly/demo-2": "https://theme-kinly.diviessential.com/overview/",
+        "kinly/demo-3": "https://theme-kinly.diviessential.com/features/",
+        "kinly/demo-4": "https://theme-kinly.diviessential.com/results/",
+        "maisonvale": "https://theme-maisonvale.diviessential.com/maisonvale-home/",
+        "maisonvale/demo-1": "https://theme-maisonvale.diviessential.com/maisonvale-home/",
+        "maisonvale/demo-2": "https://theme-maisonvale.diviessential.com/maisonvale-about/",
+        "maisonvale/demo-3": "https://theme-maisonvale.diviessential.com/maisonvale-services/",
+        "maisonvale/demo-4": "https://theme-maisonvale.diviessential.com/maisonvale-properties/",
+        "maisonvale/demo-5": "https://theme-maisonvale.diviessential.com/maisonvale-agents/",
+        "maisonvale/demo-6": "https://theme-maisonvale.diviessential.com/maisonvale-contact/",
+        "quillora": "https://theme-quillora.diviessential.com/quillora-home/",
+        "quillora/demo-1": "https://theme-quillora.diviessential.com/quillora-home/",
+        "quillora/demo-2": "https://theme-quillora.diviessential.com/quillora-about/",
+        "quillora/demo-3": "https://theme-quillora.diviessential.com/quillora-courses/",
+        "quillora/demo-4": "https://theme-quillora.diviessential.com/quillora-teams/",
+        "quillora/demo-5": "https://theme-quillora.diviessential.com/quillora-blogs/",
+        "quillora/demo-6": "https://theme-quillora.diviessential.com/quillora-contact/"
       },
       "details_urls": {
         "agency": "https://diviessential.com/agency-full-website-single-details-page/",
@@ -1074,6 +1140,85 @@
           "tags": [
             "Solar",
             "Energy"
+          ]
+        },
+        "solenne": {
+          "text": "A complete Divi website for yoga studios and teachers. It presents your classes, weekly schedule and pricing, shares student reviews and makes it easy to get in touch.",
+          "perfect_for": [
+            "Yoga Studios",
+            "Yoga Teachers",
+            "Pilates Studios",
+            "Meditation Coaches",
+            "Wellness Centers"
+          ],
+          "tags": [
+            "Yoga",
+            "Wellness"
+          ]
+        },
+        "auralume": {
+          "text": "A complete Divi website for barbershops and grooming studios. It presents your services, introduces your barbers, shows your work in a gallery and answers common booking questions.",
+          "perfect_for": [
+            "Barbershops",
+            "Grooming Studios",
+            "Hair Salons",
+            "Hair Stylists"
+          ],
+          "tags": [
+            "Barbershop",
+            "Grooming"
+          ]
+        },
+        "driftvale": {
+          "text": "A complete Divi website for travel agencies and tour operators. It showcases your destinations and trips, introduces your company and includes a blog for travel advice.",
+          "perfect_for": [
+            "Travel Agencies",
+            "Tour Operators",
+            "Trip Planners",
+            "Travel Guides"
+          ],
+          "tags": [
+            "Travel",
+            "Tourism"
+          ]
+        },
+        "kinly": {
+          "text": "A complete Divi website for SaaS products and software platforms. It introduces your product, explains its features and shows customer results that build trust.",
+          "perfect_for": [
+            "SaaS Companies",
+            "Software Startups",
+            "HR Platforms",
+            "App Makers"
+          ],
+          "tags": [
+            "SaaS",
+            "Software"
+          ]
+        },
+        "maisonvale": {
+          "text": "A complete Divi website for real estate agencies and property advisors. It showcases your properties and services, introduces your agents and helps buyers and renters contact you.",
+          "perfect_for": [
+            "Real Estate Agencies",
+            "Property Advisors",
+            "Letting Agents",
+            "Property Developers"
+          ],
+          "tags": [
+            "Real Estate",
+            "Property"
+          ]
+        },
+        "quillora": {
+          "text": "A complete Divi website for online course providers and learning platforms. It presents your courses, introduces your mentors and includes a blog for learning advice.",
+          "perfect_for": [
+            "Online Course Providers",
+            "E-Learning Platforms",
+            "Coaches & Mentors",
+            "Training Centers"
+          ],
+          "tags": [
+            "Education",
+            "Online Courses"
           ]
         }
       }
