@@ -940,7 +940,12 @@
         "medical": "https://diviessential.com/medical-full-website-single-details-page/",
         "realio": "https://diviessential.com/realio-full-website-single-details-page/",
         "roofing": "https://diviessential.com/roofing-divi-prebuilt-website/",
-        "solar": "https://diviessential.com/solar-divi-prebuilt-website/"
+        "solar": "https://diviessential.com/solar-divi-prebuilt-website/",
+        "solenne": "https://diviessential.com/solenne-full-website-single-details-page/",
+        "auralume": "https://diviessential.com/auralume-full-website-single-details-page/",
+        "kinly": "https://diviessential.com/kinly-full-website-single-details-page/",
+        "maisonvale": "https://diviessential.com/maisonvale-full-website-single-details-page/",
+        "quillora": "https://diviessential.com/quillora-full-website-single-details-page/"
       },
       "downloads": {
         "agency": "https://diviessential.com/wp-content/uploads/2022/12/Agency-All-Layouts-Import.json",
@@ -956,7 +961,8 @@
         "medical": "https://diviessential.com/wp-content/uploads/2022/12/Medical-All-Layouts-Import.json",
         "realio": "https://diviessential.com/wp-content/uploads/2026/11/Realio-Pre-Built-Website.json",
         "roofing": "https://diviessential.com/wp-content/uploads/2025/10/Roofing-Pre-Built-Website.json",
-        "solar": "https://diviessential.com/wp-content/uploads/2025/02/Solar-prebuilt-website.json"
+        "solar": "https://diviessential.com/wp-content/uploads/2025/02/Solar-prebuilt-website.json",
+        "auralume": "https://diviessential.com/wp-content/uploads/2026/12/Auralume-Pre-Built-Website.json"
       },
       "about": {
         "agency": {
