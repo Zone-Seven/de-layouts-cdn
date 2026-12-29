@@ -321,7 +321,7 @@
         "plumbo": "Handyman Services",
         "portfolio-1": "Portfolio",
         "product": "E-Commerce",
-        "product-2": "E-Commerce",
+        "product-2": "Education",
         "real-estate": "Real Estate",
         "single-product": "Single Product",
         "techie": "Technology",
@@ -358,6 +358,7 @@
         "plumbo": "https://diviessential.com/plumbo/",
         "portfolio-1": "https://diviessential.com/starter-layouts/portfolio/",
         "product": "https://diviessential.com/starter-layouts/product/",
+        "product-2": "https://diviessential.com/education/",
         "real-estate": "https://diviessential.com/real-estate/",
         "single-product": "https://diviessential.com/single-product/",
         "techie": "https://diviessential.com/techie-layout/",
@@ -652,6 +653,15 @@
             "Electronics Brands",
             "Audio Brands",
             "Online Stores"
+          ]
+        },
+        "product-2": {
+          "text": "A one-page Divi homepage for schools and online course providers. It shows your popular courses, explains how to enroll, introduces the instructors and promotes free workshops, then closes with client reviews and a newsletter form.",
+          "perfect_for": [
+            "Online Schools",
+            "Course Providers",
+            "Training Institutes",
+            "Workshop Hosts"
           ]
         },
         "real-estate": {
@@ -7673,11 +7683,12 @@
     "starter-templates__product-2": [
       {
         "demo": "demo-1",
-        "title": "Product 2",
-        "industry": "E-Commerce",
+        "title": "Education",
+        "industry": "Education",
+        "demo_url": "https://diviessential.com/education/",
         "thumbnail": "starter-templates/product-2/demo-1/thumbnail.webp",
         "thumbnail_small": "starter-templates/product-2/demo-1/thumbnail-small.webp",
-        "v": "9b5f428a",
+        "v": "fe137507",
         "modules": [
           "button",
           "feature-list",
