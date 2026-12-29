@@ -365,6 +365,9 @@
         "travel": "https://diviessential.com/starter-layouts/travel/",
         "web-services": "https://diviessential.com/web-services/"
       },
+      "details_urls": {
+        "agency": "https://demo.diviessential.com/agency-single-starter-details/"
+      },
       "about": {
         "agency": {
           "text": "A one-page Divi homepage for web and creative agencies. It introduces your team and services, then backs them up with case studies, recent projects and client reviews.",
